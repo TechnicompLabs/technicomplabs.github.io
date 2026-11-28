@@ -1,7 +1,7 @@
 ---
 title: Publications & artifacts
 permalink: /publications/
-subtitle: Selected research publications by Paul D. Martin, with original credits and links to the papers. The experimental records below accompany the lab’s systems work.
+subtitle: Here I collect my dissertation, papers I wrote with colleagues, and the notebooks, code, and measurements from my systems work.
 contents:
   - label: Selected publications
     anchor: selected-publications

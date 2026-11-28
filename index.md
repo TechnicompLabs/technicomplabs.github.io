@@ -8,7 +8,7 @@ description: The independent, noncommercial computer science and engineering lab
     <div class="cover-intro">
       <p class="eyebrow">Computer science &amp; engineering</p>
       <h1>Independent research in computing.</h1>
-      <p class="cover-lede">Technicomp Labs is the noncommercial laboratory of Paul D. Martin, Ph.D. I study how computing systems perform, build open-source software, and restore the machines that shaped the field.</p>
+      <p class="cover-lede">I’m Paul D. Martin. Technicomp Labs is my independent, noncommercial computing laboratory. I study how computing systems perform, develop open-source software, and restore historical computers.</p>
       <a class="button" href="{{ '/research/' | relative_url }}">Explore the research</a>
     </div>
     <figure class="cover-figure">

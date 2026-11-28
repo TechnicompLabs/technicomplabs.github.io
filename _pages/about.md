@@ -1,11 +1,11 @@
 ---
 title: About Technicomp Labs
 permalink: /about/
-subtitle: An independent, noncommercial computer science and engineering laboratory founded by Paul D. Martin.
+subtitle: I’m Paul D. Martin. I run Technicomp Labs as an independent, noncommercial research laboratory.
 ---
 ## The laboratory
 
-I built Technicomp Labs to give sustained technical questions a place to develop. I can instrument a running system, change its software or hardware, and keep the machine available to repeat the experiment. The same workshop supports open-source development and the restoration of historical computers and game consoles.
+When a measurement surprises me, I can keep the machine on the bench, change one part of its hardware or software, and repeat the test. I use the same workshop to develop open-source software and restore historical computers and game consoles.
 
 I keep dated notebooks with configurations, measurements, and explanations that the tests ruled out. I also use this site to collect selected research papers. Each entry identifies the authors and the institution or venue credited in the original publication.
 
