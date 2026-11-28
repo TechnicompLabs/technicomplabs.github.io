@@ -1,37 +1,16 @@
 ---
-title: "Every era at warp speed"
-kicker: "The Collection"
+title: The computing collection
 permalink: /collection/
-subtitle: "The pinnacle of computing from every decade, restored and upgraded to the limits of its era."
+subtitle: Computers and game consoles from the late 1970s through the 2000s, restored to working order and upgraded to explore the limits of each generation.
+wide: true
 ---
-
-My collection focuses on high-end computers and game consoles from the late 1970s through the 2000s. I restore each machine and then upgrade it, usually to the maximum configuration of its era using period-appropriate hardware, and sometimes modern components.
-
-The collection is the historical side of the lab's work. I use the same bench to restore and upgrade the best hardware of earlier decades, exploring each machine's limits while keeping it in working order.
-
-A full inventory will follow. For now, the photographs below show the collection as it is currently shelved.
-
-<figure>
-  <img src="/assets/images/collection-compact-macs.jpg" alt="Shelves of compact Macintosh computers with iMac G3s at either end, above a row of Performa and Power Macintosh all-in-ones">
-  <figcaption>Compact Macs up top; all-in-ones on the shelf below.</figcaption>
-</figure>
-
-<figure>
-  <img src="/assets/images/collection-power-macs.jpg" alt="Storage shelves with all-in-one Macintosh computers above a row of tower systems">
-  <figcaption>All-in-ones and towers from the PowerPC years.</figcaption>
-</figure>
-
-<figure>
-  <img src="/assets/images/collection-apple-ii.jpg" alt="Metal shelving with Apple II-era computers, monitors, and keyboards">
-  <figcaption>Apple II-era systems and monitors.</figcaption>
-</figure>
-
-<figure>
-  <img src="/assets/images/collection-consoles.jpg" alt="Closet shelves stacked with game consoles">
-  <figcaption>The console closet.</figcaption>
-</figure>
-
-<figure>
-  <img src="/assets/images/gameboy-restoration.jpg" alt="Game Boy restoration work in progress">
-  <figcaption>Game Boy restoration in progress.</figcaption>
-</figure>
+<section class="collection-lead">
+  <figure><img src="{{ '/assets/images/collection-compact-macs.jpg' | relative_url }}" width="1600" height="1200" alt="Compact Macintosh systems and iMacs above a shelf of larger Macintosh all-in-ones"><figcaption>Several generations of Macintosh hardware share the same shelves.</figcaption></figure>
+  <div><p class="eyebrow">Preservation &amp; restoration</p><h2>Keeping earlier architectures in service</h2><p>I am particularly interested in the high end of each generation. I usually start with the strongest period-appropriate configuration and sometimes use modern components to keep a machine practical to operate.</p><p>The collection and the electronics bench work together. A system on the shelf can return to the bench for diagnosis, comparison, or an upgrade.</p><a class="text-link" href="{{ '/lab/' | relative_url }}">View the facilities</a></div>
+</section>
+<div class="gallery">
+  <figure><a href="{{ '/assets/images/collection-apple-ii.jpg' | relative_url }}"><img src="{{ '/assets/images/collection-apple-ii.jpg' | relative_url }}" width="1200" height="1600" alt="Apple II-era computers, keyboards and monitors in storage" loading="lazy"></a><figcaption>Apple II-era systems and their displays.</figcaption></figure>
+  <figure><a href="{{ '/assets/images/collection-power-macs.jpg' | relative_url }}"><img src="{{ '/assets/images/collection-power-macs.jpg' | relative_url }}" width="1600" height="1200" alt="Macintosh all-in-ones above a row of tower systems" loading="lazy"></a><figcaption>All-in-ones and towers from the PowerPC years.</figcaption></figure>
+  <figure><a href="{{ '/assets/images/collection-consoles.jpg' | relative_url }}"><img src="{{ '/assets/images/collection-consoles.jpg' | relative_url }}" width="1200" height="1600" alt="Several generations of game consoles arranged on shelves" loading="lazy"></a><figcaption>The console collection.</figcaption></figure>
+  <figure><a href="{{ '/assets/images/gameboy-restoration.jpg' | relative_url }}"><img src="{{ '/assets/images/gameboy-restoration.jpg' | relative_url }}" width="900" height="1200" alt="A Game Boy disassembled with its screen, boards and case visible" loading="lazy"></a><figcaption>A Game Boy opened for restoration.</figcaption></figure>
+</div>

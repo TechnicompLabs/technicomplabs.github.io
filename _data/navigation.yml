@@ -1,11 +1,10 @@
-- title: Blog
-  url: /blog/
+- title: Research
+  url: /research/
+- title: Publications
+  url: /publications/
 - title: Projects
   url: /projects/
-- title: Benchtop Linux
-  short: Benchtop
-  url: /benchtop/
-- title: Lab
+- title: Facilities
   url: /lab/
 - title: Collection
   url: /collection/

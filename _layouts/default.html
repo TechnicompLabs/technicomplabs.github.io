@@ -5,51 +5,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
   {% feed_meta %}
-  <link rel="preload" href="{{ '/assets/fonts/nanumsquareround-EB-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   <link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}" type="image/png">
   <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="lockup" href="{{ '/' | relative_url }}" aria-label="Technicomp Labs home">
-        <picture>
-          <source srcset="{{ '/assets/images/mark-light.png' | relative_url }}" media="(prefers-color-scheme: dark)">
-          <img class="lockup-mark" src="{{ '/assets/images/mark.png' | relative_url }}" alt="" width="46" height="39">
-        </picture>
-        <span class="lockup-text">
-          <span class="lockup-name">Technicomp</span>
-          <span class="lockup-sub">Labs</span>
-        </span>
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="Technicomp Labs home">
+        <picture><source media="(prefers-color-scheme: dark)" srcset="{{ '/assets/images/mark-light.png' | relative_url }}"><img src="{{ '/assets/images/mark.png' | relative_url }}" alt="" width="48" height="48"></picture>
+        <span>Technicomp <b>Labs</b></span>
       </a>
-      <nav class="site-nav" aria-label="Primary">
+      <nav class="site-nav" aria-label="Main navigation">
         {% for item in site.data.navigation %}
-          <a href="{{ item.url | relative_url }}"{% if page.url contains item.url %} class="current" aria-current="page"{% endif %}>{% if item.short %}<span class="nav-long">{{ item.title }}</span><span class="nav-short">{{ item.short }}</span>{% else %}{{ item.title }}{% endif %}</a>
+          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif page.section == item.title %} aria-current="location"{% endif %}>{{ item.title }}</a>
         {% endfor %}
       </nav>
     </div>
   </header>
-  <div class="spectrum" aria-hidden="true"></div>
-
-  <main class="site-main">
-    {{ content }}
-  </main>
-
+  <main id="main" tabindex="-1">{{ content }}</main>
   <footer class="site-footer">
     <div class="wrap footer-row">
-      <p class="footer-id">
-        <img src="{{ '/assets/images/mark.png' | relative_url }}" alt="" width="22" height="19" class="footer-mark">
-        Technicomp Labs, a personal, noncommercial project of <a href="https://pauldmartin.phd">Paul D. Martin, Ph.D.</a>
-      </p>
-      <p class="footer-links">
+      <div><a class="footer-brand" href="{{ '/' | relative_url }}">Technicomp Labs</a><p>An independent, noncommercial research laboratory of Paul D. Martin.</p></div>
+      <nav aria-label="Additional resources">
+        <a href="{{ '/blog/' | relative_url }}">Lab notes</a>
         <a href="https://github.com/TechnicompLabs">GitHub</a>
-        <a href="{{ '/feed.xml' | relative_url }}">Feed</a>
-        <span>&copy; {{ site.time | date: "%Y" }}</span>
-      </p>
+        <a href="{{ '/feed.xml' | relative_url }}">Atom feed</a>
+      </nav>
     </div>
   </footer>
 </body>

@@ -1,9 +1,7 @@
 ---
-title: "Blog"
-kicker: "Blog"
+title: Lab notes
 permalink: /blog/
-subtitle: "Restoring and upgrading vintage computers, particularly high-end systems, along with notes on virtualization, open source infrastructure, and whatever is on the bench."
+subtitle: Dated entries from the lab, with the measurements and experimental records behind them.
 ---
 {% include topic-nav.html %}
-
 {% include post-list.html %}

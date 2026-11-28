@@ -1,6 +1,6 @@
 title: "Technicomp Labs"
-tagline: "Building, measuring, and restoring computing systems"
-description: "The personal, noncommercial computing laboratory of Paul D. Martin, Ph.D.: open-source projects, including Technicomp Benchtop Linux, applied research, and writing on vintage computers and games, virtualization, open source infrastructure, and technology education."
+tagline: "Independent research in computing"
+description: "The independent, noncommercial computing laboratory of Paul D. Martin. Research in computer systems, open-source engineering, and historical computing."
 url: "https://technicomplabs.io"
 baseurl: ""
 author: "Paul D. Martin, Ph.D."
@@ -8,7 +8,7 @@ logo: /assets/images/logo.png
 timezone: America/New_York
 
 # The dedicated Benchtop Linux site. Set live to true when it is ready for
-# visitors; the Benchtop panel and page then link to it.
+# visitors; the Labs project overview then links to it.
 benchtop_site:
   url: "https://benchtoplinux.org"
   live: false

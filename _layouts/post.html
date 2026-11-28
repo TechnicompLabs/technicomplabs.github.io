@@ -1,16 +1,11 @@
 ---
 layout: default
 ---
-<article class="measure post">
+<article class="wrap interior">
   <header class="page-header">
-    <p class="kicker"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>{% for slug in page.topics %}{% assign tp = site.data.topics | where: "slug", slug | first %}{% if tp %} &middot; <a href="{{ '/blog/topic/' | append: slug | append: '/' | relative_url }}">{{ tp.title }}</a>{% endif %}{% endfor %}</p>
+    <p class="eyebrow"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time> · Lab notes</p>
     <h1>{{ page.title }}</h1>
-    {% if page.excerpt and page.show_excerpt %}<p class="lede">{{ page.excerpt | strip_html }}</p>{% endif %}
   </header>
-  <div class="prose">
-    {{ content }}
-  </div>
-  <footer class="post-footer">
-    <a class="arrow-link" href="{{ '/blog/' | relative_url }}">&larr; All posts</a>
-  </footer>
+  <div class="prose">{{ content }}</div>
+  <footer class="post-footer"><a href="{{ '/blog/' | relative_url }}">All lab notes</a></footer>
 </article>

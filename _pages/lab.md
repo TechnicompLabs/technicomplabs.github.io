@@ -1,38 +1,18 @@
 ---
-title: "Bench, rack, and instruments"
-kicker: "The Lab"
+title: Laboratory facilities
 permalink: /lab/
-subtitle: "The workshop where the lab's machines are built, measured, restored, and upgraded."
+subtitle: The bench, instruments, and computing systems I use for hardware diagnosis, restoration, and performance measurement.
+wide: true
 ---
-
-<figure>
-  <img src="/assets/images/lab-overview.jpg" alt="Workshop overview: workbench with pegboard bin storage, parts organizers, and an open-frame hardware test bench">
-  <figcaption>The workshop: main bench, pegboard small-parts storage, and the test-bench corner.</figcaption>
-</figure>
-
-## Electronics and repair bench
-
-I use the main bench for board-level work. It has a programmable bench power supply, soldering and hot-air rework stations, an oscilloscope, and parts organizers stocked with components for restorations and upgrades. The open-frame test bench beside it holds the motherboard under diagnosis, allowing me to bring up and probe boards outside a case.
-
-<figure>
-  <img src="/assets/images/lab-bench-window.jpg" alt="Electronics workbench with parts organizers, an Apple IIe awaiting repair, and an open-frame hardware test bench">
-  <figcaption>The repair corner: an Apple IIe on the bench, parts organizers in the window, and the open-frame test bench on the right.</figcaption>
-</figure>
-
-## Compute
-
-The current systems include a mobile rack with a virtualization host, hot-swap storage, and battery backup, alongside the custom machines used for applied research. The largest is Galactus, the EPYC inference server. I publish measurements from these machines in the [LLM Performance Engineering Notebook](https://github.com/pauldmartinphd/llm-performance-engineering-notebook).
-
-<figure>
-  <img src="/assets/images/galactus-build.jpg" alt="Galactus: LLM inference server build with four AMD Radeon Pro V620 GPUs and an EPYC 7713 in a Jonsbo N5 chassis">
-  <figcaption>Galactus: EPYC 7713, 2 TB DDR4, and four Radeon Pro V620s in a Jonsbo N5 chassis.</figcaption>
-</figure>
-
-## Staging and burn-in
-
-I use a second bench to stage machines between arrival and restoration. Network switches and a KVM allow several systems to be brought up at once, with storage for machines on the shelves below.
-
-<figure>
-  <img src="/assets/images/lab-staging-bench.jpg" alt="Staging workbench with an all-in-one Macintosh, laptops, and rack-mount network switches, with tower computers shelved below">
-  <figcaption>The staging bench, with machines shelved below.</figcaption>
-</figure>
+<section class="photo-entry">
+  <figure><img src="{{ '/assets/images/lab-overview.jpg' | relative_url }}" width="1600" height="1200" alt="Electronics workshop with bench instruments, component drawers, and rolling tool cabinets"></figure>
+  <div><h2>Electronics bench</h2><p>A programmable supply and oscilloscope let me power a board and examine its behavior on the bench. Soldering and hot-air stations support component repair. An open test system beside the instruments keeps the motherboard accessible during diagnosis.</p></div>
+</section>
+<section class="photo-entry">
+  <figure><img src="{{ '/assets/images/galactus-build.jpg' | relative_url }}" width="1200" height="900" alt="Galactus during assembly, with its four GPU cards and fan shrouds exposed" loading="lazy"></figure>
+  <div><h2>Galactus</h2><p>An AMD EPYC 7713 server with eight memory channels and four Radeon Pro V620 GPUs. Galactus ran the July 2026 inference experiments with 1 TB of system RAM and the later experiments with 2 TB. Each notebook entry identifies the configuration used.</p><a class="text-link" href="https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/hardware/README.md">Hardware record</a></div>
+</section>
+<section class="photo-entry">
+  <figure><img src="{{ '/assets/images/lab-staging-bench.jpg' | relative_url }}" width="1600" height="1200" alt="Staging bench with a CRT, flat-panel display, and several computers" loading="lazy"></figure>
+  <div><h2>Staging and burn-in</h2><p>A second bench holds machines awaiting restoration or extended testing after repair. A KVM and network switches let several systems share the same console.</p><a class="text-link" href="{{ '/collection/' | relative_url }}">View the collection</a></div>
+</section>
