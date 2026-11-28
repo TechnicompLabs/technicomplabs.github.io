@@ -4,7 +4,7 @@ topics: [systems]
 excerpt: Spreading work across four GPUs explained little of the prefill improvement. A second change removed a wait in the scheduler.
 ---
 
-A July comparison on Galactus tested three versions of the llama.cpp scheduler with GLM-5.2. The first used the original scheduler. The second distributed offloaded expert computation across the GPUs. The third also removed a wait for routing information.
+A July comparison on Galactus tested how quickly llama.cpp could read an 8,192-token prompt with GLM-5.2. I set both the batch and microbatch to 8,192. Earlier tests had used smaller effective microbatches, which changed how much computation each transfer to a GPU could support. With the larger batch held fixed, I compared three versions of the scheduler.
 
 | Scheduler configuration | Prompt processing, tokens/s |
 | --- | ---: |

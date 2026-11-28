@@ -34,8 +34,8 @@ Paul D. Martin, Michael Rushanan, Stephen Checkoway, Matthew Green, and Aviel D.
 
 **Local inference.** The LLM Performance Engineering Notebook records hardware configurations, dated experiments, raw measurements, and patches. The reproduction guide maps individual findings to the procedures used to obtain them.
 
-[Reproduction guide](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/REPRODUCE.md) · [Data tables](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/tree/main/results/data) · [Raw logs](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/tree/main/results/raw-logs)
+[Experiment index](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/investigations/README.md) · [Reproduction guide](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/REPRODUCE.md) · [Data tables](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/tree/main/results/data) · [Raw logs](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/tree/main/results/raw-logs)
 
 **Workstation engineering.** The Benchtop Linux notebook documents the operating system’s design and development. The package patterns specify the tools included in the system image.
 
-[Development notebook](https://github.com/pauldmartinphd/benchtop-linux-notebook) · [Package patterns](https://github.com/TechnicompLabs/benchtop-patterns)
+[Design notebook](https://github.com/pauldmartinphd/benchtop-linux-notebook) · [Dated build log](https://github.com/pauldmartinphd/benchtop-linux-notebook/blob/main/Build%20Log/README.md) · [Package patterns](https://github.com/TechnicompLabs/benchtop-patterns)

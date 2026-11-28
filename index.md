@@ -35,7 +35,7 @@ description: The independent, noncommercial computer science and engineering lab
         <article>
           <p class="eyebrow">Operating systems</p>
           <h3><a href="{{ '/benchtop/' | relative_url }}">Benchtop Linux</a></h3>
-          <p>An immutable workstation built on openSUSE Tumbleweed, with a longer stabilization window for the kernel and desktop.</p>
+          <p>A Tumbleweed workstation that boots into a new snapshot after each system update. Applications and additional command-line tools live in the user’s account.</p>
           <a class="text-link" href="{{ '/benchtop/' | relative_url }}">Explore the project</a>
         </article>
         <article>

@@ -7,9 +7,15 @@ subtitle: An immutable Linux workstation derived from openSUSE Aeon and built on
 ---
 ## The workstation
 
-Benchtop combines a rolling userspace with a more conservative kernel and desktop. Compilers and development tools follow Tumbleweed. The LTS kernel is the default, with a current kernel available for newer hardware. The Blueprint Environment follows the previous supported GNOME release.
+Benchtop’s release policy pairs rolling Tumbleweed compilers and libraries with an LTS kernel by default and a current kernel for newer hardware. The Blueprint Environment targets the previous upstream-supported GNOME release so its extensions can be tested together before a desktop upgrade.
 
-The system image contains hardware integration, toolchains, and privileged services. Updates create a new snapshot that can be rolled back. Users install graphical applications and additional command-line tools in their own accounts. Containers and virtual machines provide environments for projects that need a different system configuration.
+System updates prepare a new Btrfs snapshot that takes effect at the next boot. A previous snapshot remains available for rollback. The image includes Flatpak support in GNOME Software and the `brew` command for additional tools. Flathub is configured for each user at first login, and the first invocation of `brew` sets up Homebrew in that user’s home directory. The application design also brings AppImages from AppImageHub into the same graphical software manager.
+
+## Trying the alpha
+
+The November alpha uses Tumbleweed’s `kernel-default`. The custom kernel, GNOME release pin, and AppImageHub backend are still in development. The x86-64 USB image offers two choices at login. **Create User** lets you try the workstation from the stick. **Install Benchtop** starts the tik installer and offers optional programming-language and remote-administration packages. Accounts created on the stick carry over to systems installed from it. A network installer based on Agama is in development.
+
+[USB image documentation](https://github.com/TechnicompLabs/benchtop-image) · [Installer development](https://github.com/TechnicompLabs/benchtop-installer) · [Build configuration](https://github.com/pauldmartinphd/benchtop-linux-notebook/blob/main/Build%20Configuration.md)
 
 ## Project resources
 

@@ -24,15 +24,19 @@ I measure prompt processing and token generation separately. In a July GLM-5.2 t
   <figcaption>Galactus running DeepSeek with Project Maya on October 24, 2026. The dashboard distinguishes the most recent request from the aggregate across 90 requests. Select the image for the full-size capture.</figcaption>
 </figure>
 
-In November I divided the GPUs between two resident models. That made switching between them practical. The notebook identifies which settings came from separate benchmarks and leaves throughput during simultaneous generation as an open question.
+In November I wanted to switch models without waiting several minutes for their weights to load. I gave two GPUs to DeepSeek-V4.1-Flash-1017 and two to GLM-5.3-Flash. In separate tuning runs they generated 29.0 and 21.5 tokens/s respectively. Simultaneous generation would be a different test because the two services share the EPYC processor and its memory channels.
 
-[Read the two-model configuration](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/results/lab-notebook/2026-11-10-maya-dual-model-production.md) · [Reproduction guide](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/REPRODUCE.md)
+[Two-GPU results and tested prompt lengths]({{ '/blog/2026/11/sharing-galactus/' | relative_url }}) · [Reproduction guide](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/REPRODUCE.md)
+
+Later that month I tested what actually reached the model when I uploaded a document to Open WebUI. Docling could extract its text, but a request for a whole-document summary could still receive only a few retrieved passages. The record traces the difference between file conversion, retrieval, and sending the full text as context.
+
+[Document ingestion and retrieval notes](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/results/lab-notebook/2026-11-11-to-15-docling-and-retrieval.md)
 
 ## Workstation systems
 
-A workstation may finish a background job quickly and still hesitate when its user switches windows. Benchtop Linux gives me a working system in which to investigate that tradeoff. Its design notebook covers desktop behavior, scheduling policy, and the choice of which parts of a rolling distribution to stabilize.
+A Benchtop laptop began stuttering during snapshot operations. A kernel stack trace caught the Btrfs transaction thread waiting for the SSD to discard freed blocks. The installer had written the synchronous discard option into the mount table. I switched the laptop to asynchronous discard and repaired a separate SELinux labeling problem in the same session. The desktop recovered after reboot. The trace identifies where the thread blocked, while the two repairs limit what I can attribute to either change alone.
 
-[Benchtop Linux]({{ '/benchtop/' | relative_url }}) · [Development notebook](https://github.com/pauldmartinphd/benchtop-linux-notebook)
+[October 26 diagnosis](https://github.com/pauldmartinphd/benchtop-linux-notebook/blob/main/Build%20Log/2026-10-26.md) · [October 27 installer change](https://github.com/pauldmartinphd/benchtop-linux-notebook/blob/main/Build%20Log/2026-10-27.md) · [Benchtop Linux]({{ '/benchtop/' | relative_url }})
 
 ## Historical systems
 

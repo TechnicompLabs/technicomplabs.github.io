@@ -1,12 +1,12 @@
 # Benchtop Linux: product content source
 
-Editorial source material for the future benchtoplinux.org site. This is not a draft of that site and does not imply its page structure or design. Copy for benchtoplinux.org should be written fresh for its actual layout, screenshots, navigation, release status, and download experience, using this file as source material.
+Editorial source for benchtoplinux.org. The product descriptions below describe the intended public release. For claims about a specific alpha, use the [build configuration](https://github.com/pauldmartinphd/benchtop-linux-notebook/blob/main/Build%20Configuration.md), dated build log, and package sources.
 
 This file is excluded from the Jekyll build of technicomplabs.io. The Labs site keeps a shorter, conceptual explanation of Benchtop Linux at `/benchtop/`; the longer versions of that material are preserved here.
 
 Conventions used below:
 
-- **Established** marks facts confirmed for publication.
+- **Established** identifies an agreed product decision. The alpha build record below identifies features available to testers.
 - **Rationale** marks design reasoning that can be stated as the project's intent.
 - **Not yet established** marks things that should not be published as fact until they are confirmed.
 
@@ -43,11 +43,11 @@ Conventions used below:
 **Established**
 
 - Status: alpha. Installable images are released.
-- Architectures: x86 and ARM.
+- The release targets x86-64 and ARM. The documented self-installing alpha USB image is x86-64.
 - Images are built and published through the openSUSE Build Service: <https://build.opensuse.org/project/show/home:technicomp>
 - Source and packaging: <https://github.com/TechnicompLabs>
-- Design notes: <https://github.com/pauldmartinphd/benchtop-notes>
-- The domain benchtoplinux.org is registered. As of September 2026 the site is not live.
+- Design notes and build log: <https://github.com/pauldmartinphd/benchtop-linux-notebook>
+- November 28, 2026 alpha: the x86-64 image uses Tumbleweed’s `kernel-default` and GNOME packages, and includes Flatpak support, per-user Flathub setup, and the Homebrew bootstrap command. The custom kernel branches, GNOME old-stable policy, and AppImageHub backend are release targets. The tik USB image remains the documented installation path while the Agama network installer is tested. [Installer source](https://github.com/TechnicompLabs/benchtop-installer)
 
 ---
 
@@ -123,7 +123,7 @@ The base operating system stays consistent, recoverable, and identical to what w
 - Every update is a snapshot, so rollback is always available.
 - Because the system image is the same on every machine, a problem found on one machine can be reproduced on another. This is also why users do not layer packages onto the system. *(Inferred during editing; confirm before publishing.)*
 
-**Not yet established:** snapshot retention counts, automatic rollback or boot-health checks, update cadence, and the update notification/scheduling UX. Document these from the actual implementation.
+Benchtop’s health checker selects the most recent snapshot that passed its checks for the next boot if the first boot after an update fails its checks. [Boot and update policy](https://github.com/pauldmartinphd/benchtop-linux-notebook/blob/main/System%20Core/Boot%20and%20Init.md)
 
 ---
 
@@ -152,7 +152,7 @@ The working rule: **do not modify the operating system; extend your account.**
 
 **Container and VM tools in the image:** Podman, Buildah, Skopeo, and Distrobox for containers; Cockpit with its machines, Podman, storage, and networking modules for browser-based management.
 
-**Not yet established:** how Homebrew is bootstrapped. Installation and usage instructions for each layer belong in the documentation.
+The settings package includes `/usr/bin/brew`. On first use it installs Homebrew under the user’s home directory without sudo. The login profile adds it to the user’s path. [Shipped settings](https://github.com/TechnicompLabs/benchtop-settings)
 
 ---
 
@@ -192,13 +192,13 @@ The working rule: **do not modify the operating system; extend your account.**
 |---|---|
 | CPU | x86-64-v3, 4 cores / 8 threads or better |
 | Memory | 16 GB minimum; 32 GB or more recommended |
-| Storage | 1 TB SSD minimum |
+| Storage | 1 TB SSD workstation design target |
 | Display | 1920×1080 minimum |
 | Graphics | Hardware acceleration suitable for the supported GNOME/Wayland stack |
 
 **Rationale:** The baseline gives the project a clear support target. Benchtop Linux is a workstation operating system, and it is not intended for very old or undersized hardware.
 
-**How to present it** (as published on the Labs page): this is the hardware Benchtop is designed and tested for, not a promise that every workload fits within it. Large builds, several virtual machines at once, large datasets, and local models may need substantially more memory, storage, or GPU capacity. The 1 TB figure is the capacity of the drive, not the size of the installation. The x86-64-v3 level applies only to x86; never apply it to ARM.
+**How to present it** (as published on the Labs page): this is the hardware Benchtop is designed and tested for, not a promise that every workload fits within it. Large builds, several virtual machines at once, large datasets, and local models may need substantially more memory, storage, or GPU capacity. The 1 TB workstation target allows space for projects. The installer project documents a 120 GB minimum supported disk. [Installer documentation](https://github.com/TechnicompLabs/benchtop-installer) The x86-64-v3 level applies only to x86; never apply it to ARM.
 
 **Established:** x86-64-v3 is the officially supported level, not a hard requirement. The image follows Tumbleweed's x86-64 baseline and will boot on older CPUs, but systems below the documented baseline are unsupported. Problems reported on them are out of scope.
 
@@ -212,7 +212,7 @@ The working rule: **do not modify the operating system; extend your account.**
 | Firmware | UEFI boot, ideally Arm SystemReady-certified |
 | Kernel and graphics | Supported by the upstream Linux kernel and Mesa, with no vendor board-support package required |
 | Memory | 16 GB minimum; 32 GB or more recommended |
-| Storage | 1 TB SSD minimum |
+| Storage | 1 TB SSD workstation design target |
 | Display | 1920×1080 minimum |
 
 **Rationale:** ARMv8.2-A plays roughly the role that x86-64-v3 plays on x86. Most ARM cores lack SMT, so the core count is stated without threads. UEFI boot keeps ARM to one image rather than per-device boot arrangements, which fits the single tested system image. Requiring upstream kernel and Mesa support is the ARM counterpart of the graphics requirement, because many ARM GPUs work only with vendor drivers.
@@ -250,7 +250,7 @@ The working rule: **do not modify the operating system; extend your account.**
 
 Short framing: a desktop should not be treated as a throughput-oriented server with a GUI attached.
 
-**Not yet established:** the specific scheduler, I/O, memory-pressure, and power settings; benchmark methodology; and measured results. Publish them only from the actual configuration and real measurements.
+Benchtop Focus Priority reports the focused window to System76 Scheduler. The notebook proposes frame-time and input-latency measurements under concurrent load. Cite completed measurements separately when available. [Scheduler packages](https://github.com/TechnicompLabs/benchtop-scheduler) · [Benchmarking plan](https://github.com/pauldmartinphd/benchtop-linux-notebook/blob/main/Performance/Benchmarking.md)
 
 ---
 
