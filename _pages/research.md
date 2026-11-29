@@ -5,8 +5,8 @@ subtitle: I study how software behaves on real hardware. The lab notebooks recor
 contents:
   - label: Local inference
     anchor: local-inference
-  - label: Workstation systems
-    anchor: workstation-systems
+  - label: Technicomp Benchtop Linux (TCBL)
+    anchor: technicomp-benchtop-linux-tcbl
   - label: Historical systems
     anchor: historical-systems
 ---
@@ -15,7 +15,7 @@ contents:
 
 A large mixture-of-experts model can fit in system memory while exceeding the combined memory of four GPUs. Which work should the CPU and each GPU perform? How much time goes into moving weights, waiting for another operation, or computing the next token?
 
-I measure prompt processing and token generation separately. In a July GLM-5.2 test, spreading work across all four GPUs barely changed prompt throughput. Pairing that change with the removal of a scheduler wait raised throughput from 104.97 to 119.36 tokens per second. Generation held at 5.51 tokens per second in the matched comparison. Those measurements narrow the result to one stage of inference on this configuration.
+I measure prompt processing and token generation separately. In a July GLM-5.2 test, spreading work across all four GPUs barely changed prompt throughput. Pairing that change with the removal of a scheduler wait raised throughput from 104.97 to 119.36 tokens per second. Generation held at 5.51 tokens per second in the matched comparison.
 
 [Read the July experiment](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/results/lab-notebook/2026-07-21-prefill-patch.md) · [Inspect the patches](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/tree/main/patches)
 
@@ -32,11 +32,13 @@ Later that month I tested what actually reached the model when I uploaded a docu
 
 [Document ingestion and retrieval notes](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/results/lab-notebook/2026-11-11-to-15-docling-and-retrieval.md)
 
-## Workstation systems
+## Technicomp Benchtop Linux (TCBL)
 
-A Benchtop laptop began stuttering during snapshot operations. A kernel stack trace caught the Btrfs transaction thread waiting for the SSD to discard freed blocks. The installer had written the synchronous discard option into the mount table. I switched the laptop to asynchronous discard and repaired a separate SELinux labeling problem in the same session. The desktop recovered after reboot. The trace identifies where the thread blocked, while the two repairs limit what I can attribute to either change alone.
+I started Benchtop Linux while studying how Linux distributions deliver security fixes. When an upstream project fixes a flaw, how long does it take before a user can install the fix? A distribution that keeps an older package version can backport the fix to that version. An older release can also predate the code that introduced the flaw. Comparing version numbers alone misses both cases.
 
-[October 26 diagnosis](https://github.com/pauldmartinphd/benchtop-linux-notebook/blob/main/Build%20Log/2026-10-26.md) · [October 27 installer change](https://github.com/pauldmartinphd/benchtop-linux-notebook/blob/main/Build%20Log/2026-10-27.md) · [Benchtop Linux]({{ '/benchtop/' | relative_url }})
+Those questions shaped two choices in Benchtop. Its applications and development tools follow openSUSE Tumbleweed. For the kernel, I plan to track a long-term support release maintained by the upstream Linux kernel project. The November alpha still uses Tumbleweed’s kernel. My research asks how each policy affects the time users spend exposed to vulnerabilities.
+
+[Benchtop Linux project]({{ '/benchtop/' | relative_url }}) · [Distribution design notes](https://github.com/pauldmartinphd/benchtop-linux-notebook/blob/main/System%20Core/Distro%20Vision.md)
 
 ## Historical systems
 

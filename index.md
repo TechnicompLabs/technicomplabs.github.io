@@ -27,7 +27,7 @@ description: The independent, noncommercial computer science and engineering lab
         <div>
           <p class="eyebrow">Performance engineering</p>
           <h3><a href="{{ '/research/#local-inference' | relative_url }}">Where does the time go during local inference?</a></h3>
-          <p>On Galactus, four GPUs share the work of running a large language model. I use raw timings and changes to the scheduler to test what limits throughput.</p>
+          <p>On Galactus, four GPUs share the work of running a large language model. On an 8,192-token prompt, I measured how long GLM-5.2 took to read its input before and after I removed a wait in the scheduler and spread the work across the GPUs.</p>
           <a class="text-link" href="{{ '/research/#local-inference' | relative_url }}">Read the investigation</a>
         </div>
       </article>
@@ -41,14 +41,14 @@ description: The independent, noncommercial computer science and engineering lab
         <article>
           <p class="eyebrow">Computing history</p>
           <h3><a href="{{ '/collection/' | relative_url }}">The working collection</a></h3>
-          <p>From the Apple II to PowerPC towers, the collection lets me restore earlier architectures and test what their hardware can do.</p>
+          <p>I restore machines from the Apple II to PowerPC towers and test upgrades on the original hardware.</p>
           <a class="text-link" href="{{ '/collection/' | relative_url }}">Visit the collection</a>
         </article>
       </div>
     </div>
   </section>
   <section class="reading-strip" aria-labelledby="reading-title">
-    <div><h2 id="reading-title">Publications &amp; artifacts</h2><p>Papers, technical reports, experimental notebooks, and the material behind the measurements.</p></div>
-    <a class="text-link" href="{{ '/publications/' | relative_url }}">Browse publications and artifacts</a>
+    <div><h2 id="reading-title">Publications and notebooks</h2><p>Read my published papers, check the measurements from Galactus, or follow the development of Benchtop Linux.</p></div>
+    <a class="text-link" href="{{ '/publications/' | relative_url }}">Browse publications and notebooks</a>
   </section>
 </div>

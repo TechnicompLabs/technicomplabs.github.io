@@ -19,7 +19,7 @@ Conventions used below:
 - Full name: **Technicomp Benchtop Linux**. Short form: **Benchtop Linux**. Spelled "Technicomp," never "TechniComp."
 - Category: a **stabilized workstation rolling release derived from openSUSE Aeon and built on Tumbleweed**.
 - Relationship of the three openSUSE projects: **Aeon is the direct lineage; Tumbleweed is the distribution base; MicroOS provides the shared transactional infrastructure.** Short form: "Derived from openSUSE Aeon and built on Tumbleweed." Spec-list form: "openSUSE Aeon / Tumbleweed." Explain MicroOS only where the architecture is discussed. (Supersedes the earlier guidance to name MicroOS instead of Aeon.)
-- Lineage: Benchtop is derived from [openSUSE Aeon](https://aeondesktop.org/). The image repository is forked from Aeon's KIWI image description and keeps Aeon's installation and storage work (the tik installer, systemd-repart, LUKS2 with TPM2, btrfs read-only snapshots, UEFI and systemd-boot). Credit Aeon plainly; don't make "fork" the product's identity. Benchtop adds a broader workstation toolset, the Blueprint Environment, and its own kernel and desktop release policies.
+- Lineage: Benchtop is derived from [openSUSE Aeon](https://aeondesktop.org/). The image repository is forked from Aeon's KIWI image description and keeps Aeon's installation and storage work (the tik installer, systemd-repart, LUKS2 with TPM2, read-only snapshots, UEFI and systemd-boot). Credit Aeon plainly; don't make "fork" the product's identity. Benchtop adds a broader workstation toolset, the Blueprint Environment, and its own kernel and desktop release policies.
 - Desktop: the **Blueprint Environment** is the complete, integrated GNOME-based desktop experience. The **Blueprint Shell** is only the GNOME Shell layer of it (extensions, Shell configuration, Shell behavior). Neither is a fork of GNOME.
 - GNOME policy: in prose, "**the previous upstream-supported GNOME release**" (or "the previous supported GNOME release"). GNOME's own name for this branch is "old stable," two words; "old-stable" is only GNOME's release-type label. Never write "previous stable," which implies the release is unsupported.
 - Kernel policy: **LTS by default; a current kernel for hardware enablement.**
@@ -47,7 +47,7 @@ Conventions used below:
 - Images are built and published through the openSUSE Build Service: <https://build.opensuse.org/project/show/home:technicomp>
 - Source and packaging: <https://github.com/TechnicompLabs>
 - Design notes and build log: <https://github.com/pauldmartinphd/benchtop-linux-notebook>
-- November 28, 2026 alpha: the x86-64 image uses Tumbleweed’s `kernel-default` and GNOME packages, and includes Flatpak support, per-user Flathub setup, and the Homebrew bootstrap command. The custom kernel branches, GNOME old-stable policy, and AppImageHub backend are release targets. The tik USB image remains the documented installation path while the Agama network installer is tested. [Installer source](https://github.com/TechnicompLabs/benchtop-installer)
+- November 28, 2026 alpha: the x86-64 image uses Tumbleweed’s `kernel-default` and GNOME packages, and includes Flatpak support, per-user Flathub setup, and the Homebrew bootstrap command. The custom kernel branches, GNOME old-stable policy, and AppImageHub backend are release targets. The tik USB image remains the documented installation path while the Agama network installer is tested. The November 28 Agama test booted in an emulated UEFI machine and resolved the packages. It stopped before installation. [Installer source](https://github.com/TechnicompLabs/benchtop-installer)
 
 ---
 
@@ -108,7 +108,7 @@ Useful short framing: *not every part of an operating system fails in the same w
 **Established**
 
 - Built on the immutable, transactional model that Aeon shares with openSUSE MicroOS.
-- Updates are applied to a new btrfs snapshot, not to the running system. The machine switches to that snapshot at the next boot.
+- Updates are applied to a new snapshot, not to the running system. The machine switches to that snapshot at the next boot.
 - If an update causes a problem, the previous snapshot is still available to roll back to.
 
 **Rationale** (longer version):
@@ -186,19 +186,19 @@ The settings package includes `/usr/bin/brew`. On first use it installs Homebrew
 
 ### 8.1 Documented hardware baseline
 
-**Established** (set September 2026; this is the support target)
+**Established** (updated November 28, 2026)
 
 | Component | Baseline |
 |---|---|
-| CPU | x86-64-v3, 4 cores / 8 threads or better |
+| CPU | x86-64-v3, 4 cores minimum, 8 cores recommended |
 | Memory | 16 GB minimum; 32 GB or more recommended |
-| Storage | 1 TB SSD workstation design target |
+| Storage | 256 GB SSD minimum, 1 TB recommended |
 | Display | 1920×1080 minimum |
 | Graphics | Hardware acceleration suitable for the supported GNOME/Wayland stack |
 
 **Rationale:** The baseline gives the project a clear support target. Benchtop Linux is a workstation operating system, and it is not intended for very old or undersized hardware.
 
-**How to present it** (as published on the Labs page): this is the hardware Benchtop is designed and tested for, not a promise that every workload fits within it. Large builds, several virtual machines at once, large datasets, and local models may need substantially more memory, storage, or GPU capacity. The 1 TB workstation target allows space for projects. The installer project documents a 120 GB minimum supported disk. [Installer documentation](https://github.com/TechnicompLabs/benchtop-installer) The x86-64-v3 level applies only to x86; never apply it to ARM.
+**How to present it** (as published on the Labs page): this is the hardware Benchtop is designed and tested for, not a promise that every workload fits within it. Large builds, several virtual machines at once, large datasets, and local models may need substantially more memory, storage, or GPU capacity. The recommended 1 TB SSD allows space for projects. [Current hardware baseline](https://github.com/pauldmartinphd/benchtop-linux-notebook#supported-hardware-baseline) The x86-64-v3 level applies only to x86; never apply it to ARM.
 
 **Established:** x86-64-v3 is the officially supported level, not a hard requirement. The image follows Tumbleweed's x86-64 baseline and will boot on older CPUs, but systems below the documented baseline are unsupported. Problems reported on them are out of scope.
 
@@ -212,7 +212,7 @@ The settings package includes `/usr/bin/brew`. On first use it installs Homebrew
 | Firmware | UEFI boot, ideally Arm SystemReady-certified |
 | Kernel and graphics | Supported by the upstream Linux kernel and Mesa, with no vendor board-support package required |
 | Memory | 16 GB minimum; 32 GB or more recommended |
-| Storage | 1 TB SSD workstation design target |
+| Storage | 256 GB SSD minimum, 1 TB recommended |
 | Display | 1920×1080 minimum |
 
 **Rationale:** ARMv8.2-A plays roughly the role that x86-64-v3 plays on x86. Most ARM cores lack SMT, so the core count is stated without threads. UEFI boot keeps ARM to one image rather than per-device boot arrangements, which fits the single tested system image. Requiring upstream kernel and Mesa support is the ARM counterpart of the graphics requirement, because many ARM GPUs work only with vendor drivers.

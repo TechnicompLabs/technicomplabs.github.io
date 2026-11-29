@@ -1,12 +1,12 @@
 ---
-title: Publications & artifacts
+title: Publications and notebooks
 permalink: /publications/
 subtitle: Here I collect my dissertation, papers I wrote with colleagues, and the notebooks, code, and measurements from my systems work.
 contents:
   - label: Selected publications
     anchor: selected-publications
-  - label: Experimental artifacts
-    anchor: experimental-artifacts
+  - label: Research notebooks
+    anchor: research-notebooks
 ---
 ## Selected publications
 
@@ -30,7 +30,7 @@ Paul D. Martin, Michael Rushanan, Stephen Checkoway, Matthew Green, and Aviel D.
 
 [Full publication list](https://pauldmartin.phd/publications/)
 
-## Experimental artifacts
+## Research notebooks
 
 **Local inference.** The LLM Performance Engineering Notebook records hardware configurations, dated experiments, raw measurements, and patches. The reproduction guide maps individual findings to the procedures used to obtain them.
 
