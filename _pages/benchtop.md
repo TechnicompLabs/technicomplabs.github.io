@@ -7,15 +7,19 @@ subtitle: An immutable Linux workstation derived from openSUSE Aeon and built on
 ---
 ## The workstation
 
-Benchtop’s release policy pairs rolling Tumbleweed compilers and libraries with an LTS kernel by default and a current kernel for newer hardware. The Blueprint Environment targets the previous upstream-supported GNOME release so its extensions can be tested together before a desktop upgrade.
+The November alpha uses Tumbleweed’s kernel and GNOME packages. I plan to offer an upstream LTS kernel by default and a current kernel for newer hardware. The Blueprint desktop targets the preceding upstream-supported GNOME release so I can test its extensions before upgrading.
 
-System updates prepare a new snapshot that takes effect at the next boot. A previous snapshot remains available for rollback. The image includes Flatpak support in GNOME Software and the `brew` command for additional tools. Flathub is configured for each user at first login, and the first invocation of `brew` sets up Homebrew in that user’s home directory. I plan to add AppImageHub to GNOME Software.
+System updates take effect at the next boot. You can roll back to a previous snapshot. GNOME Software installs Flatpaks from Flathub, which the system configures at first login. Running `brew` for the first time sets up Homebrew in your home directory. AppImageHub support is planned.
 
 ## Trying the alpha
 
-The November alpha uses Tumbleweed’s `kernel-default`. The custom kernel, GNOME release pin, and AppImageHub backend are still in development. The x86-64 USB image offers two choices at login. **Create User** lets you try the workstation from the stick. **Install Benchtop** starts the tik installer and offers optional programming-language and remote-administration packages. Accounts created on the stick carry over to systems installed from it. The experimental Agama network installer booted in a UEFI virtual machine and resolved the base and optional packages. The November 28 test stopped before it wrote a system to disk.
+On the x86-64 USB image, choose **Create User** to try the workstation from the stick or **Install Benchtop** to run the tik installer. The installer copies accounts created on the stick and offers optional packages for programming or remote administration. On November 28, the experimental Agama network installer booted in a UEFI virtual machine and resolved the packages. The test stopped before disk installation.
 
-The x86-64 design calls for an x86-64-v3 processor with at least four cores, 16 GB of memory, and a 256 GB SSD. I recommend eight cores, 32 GB of memory or more, and a 1 TB SSD.
+| x86-64 hardware | Minimum | Recommended |
+| --- | --- | --- |
+| x86-64-v3 processor | 4 cores | 8 cores |
+| Memory | 16 GB | 32 GB or more |
+| SSD | 256 GB | 1 TB |
 
 [USB image documentation](https://github.com/TechnicompLabs/benchtop-image) · [Installer development](https://github.com/TechnicompLabs/benchtop-installer) · [Build configuration](https://github.com/pauldmartinphd/benchtop-linux-notebook/blob/main/Build%20Configuration.md)
 

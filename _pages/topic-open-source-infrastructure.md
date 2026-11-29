@@ -1,7 +1,7 @@
 ---
 title: "Open source infrastructure"
 kicker: "Lab notes"
-subtitle: "Software and services that people can run, inspect, and control themselves."
+subtitle: "Open-source software you can run on your own hardware."
 permalink: /blog/topic/open-source-infrastructure/
 topic: open-source-infrastructure
 ---

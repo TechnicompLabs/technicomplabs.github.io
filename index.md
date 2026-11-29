@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Technicomp Labs
-description: The independent, noncommercial computer science and engineering laboratory of Paul D. Martin. Research notebooks, open-source systems and a working collection of historical computers.
+description: Paul D. Martin’s independent, noncommercial computing laboratory.
 ---
 <section class="cover">
   <div class="wrap cover-grid">
     <div class="cover-intro">
       <p class="eyebrow">Computer science &amp; engineering</p>
       <h1>Independent research in computing.</h1>
-      <p class="cover-lede">I’m Paul D. Martin. Technicomp Labs is my independent, noncommercial computing laboratory. I study how computing systems perform, develop open-source software, and restore historical computers.</p>
+      <p class="cover-lede">I’m Paul D. Martin. At Technicomp Labs I study how software performs on real hardware. I also use the workshop to restore historical computers.</p>
       <a class="button" href="{{ '/research/' | relative_url }}">Explore the research</a>
     </div>
     <figure class="cover-figure">
@@ -26,8 +26,8 @@ description: The independent, noncommercial computer science and engineering lab
         <img src="{{ '/assets/images/galactus-build.jpg' | relative_url }}" width="1200" height="900" alt="Four Radeon Pro accelerators installed side by side inside Galactus">
         <div>
           <p class="eyebrow">Performance engineering</p>
-          <h3><a href="{{ '/research/#local-inference' | relative_url }}">Where does the time go during local inference?</a></h3>
-          <p>On Galactus, four GPUs share the work of running a large language model. On an 8,192-token prompt, I measured how long GLM-5.2 took to read its input before and after I removed a wait in the scheduler and spread the work across the GPUs.</p>
+          <h3><a href="{{ '/research/#local-inference' | relative_url }}">Faster prompt processing on Galactus</a></h3>
+          <p>GLM-5.2 read an 8,192-token prompt 13.7% faster after I spread the work across four GPUs and removed a scheduler wait.</p>
           <a class="text-link" href="{{ '/research/#local-inference' | relative_url }}">Read the investigation</a>
         </div>
       </article>
@@ -48,7 +48,7 @@ description: The independent, noncommercial computer science and engineering lab
     </div>
   </section>
   <section class="reading-strip" aria-labelledby="reading-title">
-    <div><h2 id="reading-title">Publications and notebooks</h2><p>Read my published papers, check the measurements from Galactus, or follow the development of Benchtop Linux.</p></div>
+    <div><h2 id="reading-title">Publications and notebooks</h2><p>My notebooks include the Galactus benchmarks and the Benchtop Linux build log.</p></div>
     <a class="text-link" href="{{ '/publications/' | relative_url }}">Browse publications and notebooks</a>
   </section>
 </div>

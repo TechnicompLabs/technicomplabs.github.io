@@ -1,7 +1,7 @@
 ---
 title: Research
 permalink: /research/
-subtitle: I study how software behaves on real hardware. The lab notebooks record the machine, the question, the measurements, and what changed my interpretation.
+subtitle: I study how software behaves on the hardware that runs it.
 contents:
   - label: Local inference
     anchor: local-inference
@@ -13,9 +13,9 @@ contents:
 
 <h2 id="local-inference">Local inference on Galactus</h2>
 
-A large mixture-of-experts model can fit in system memory while exceeding the combined memory of four GPUs. Which work should the CPU and each GPU perform? How much time goes into moving weights, waiting for another operation, or computing the next token?
+The models I run on Galactus fit in system RAM but exceed the combined memory of its four GPUs. I test how to divide the work between the CPU and GPUs.
 
-I measure prompt processing and token generation separately. In a July GLM-5.2 test, spreading work across all four GPUs barely changed prompt throughput. Pairing that change with the removal of a scheduler wait raised throughput from 104.97 to 119.36 tokens per second. Generation held at 5.51 tokens per second in the matched comparison.
+In July I tested a change to the llama.cpp scheduler with GLM-5.2. Spreading work across four GPUs barely affected prompt processing. Removing a scheduler wait as well raised throughput from 104.97 to 119.36 tokens per second. Generation held at 5.51 tokens per second.
 
 [Read the July experiment](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/results/lab-notebook/2026-07-21-prefill-patch.md) · [Inspect the patches](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/tree/main/patches)
 
@@ -28,20 +28,20 @@ In November I wanted to switch models without waiting several minutes for their 
 
 [Two-GPU results and tested prompt lengths]({{ '/blog/2026/11/sharing-galactus/' | relative_url }}) · [Reproduction guide](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/REPRODUCE.md)
 
-Later that month I tested what actually reached the model when I uploaded a document to Open WebUI. Docling could extract its text, but a request for a whole-document summary could still receive only a few retrieved passages. The record traces the difference between file conversion, retrieval, and sending the full text as context.
+In November I traced what Open WebUI sent to the model when I asked it to summarize an uploaded document. Docling extracted the full text, but the model sometimes received only a few passages.
 
 [Document ingestion and retrieval notes](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/results/lab-notebook/2026-11-11-to-15-docling-and-retrieval.md)
 
 ## Technicomp Benchtop Linux (TCBL)
 
-I started Benchtop Linux while studying how Linux distributions deliver security fixes. When an upstream project fixes a flaw, how long does it take before a user can install the fix? A distribution that keeps an older package version can backport the fix to that version. An older release can also predate the code that introduced the flaw. Comparing version numbers alone misses both cases.
+I started Benchtop Linux while studying how long it takes an upstream security fix to reach Linux users. I check each distribution’s source for backported fixes and exclude releases that never shipped the vulnerable code.
 
-Those questions shaped two choices in Benchtop. Its applications and development tools follow openSUSE Tumbleweed. For the kernel, I plan to track a long-term support release maintained by the upstream Linux kernel project. The November alpha still uses Tumbleweed’s kernel. My research asks how each policy affects the time users spend exposed to vulnerabilities.
+Benchtop’s applications and development tools follow openSUSE Tumbleweed. The November alpha also uses Tumbleweed’s kernel. I plan to use an upstream long-term support kernel by default.
 
 [Benchtop Linux project]({{ '/benchtop/' | relative_url }}) · [Distribution design notes](https://github.com/pauldmartinphd/benchtop-linux-notebook/blob/main/System%20Core/Distro%20Vision.md)
 
 ## Historical systems
 
-Restoring a computer gives me a way to investigate its original design decisions. I work with period hardware, then explore what changes when a processor, storage device, or peripheral is upgraded. The collection includes several generations of Macintosh hardware as well as earlier Apple systems and consoles.
+I restore historical computers to see how they perform on their original hardware and what changes after an upgrade. The collection includes early Apple computers and several generations of Macintosh.
 
 [Explore the collection]({{ '/collection/' | relative_url }}) · [See the repair facilities]({{ '/lab/' | relative_url }})

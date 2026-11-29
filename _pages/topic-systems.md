@@ -1,7 +1,7 @@
 ---
 title: "Systems"
 kicker: "Lab notes"
-subtitle: "How systems are built, virtualized, measured, and tuned, and applied research on them."
+subtitle: "Experiments in system performance and virtualization."
 permalink: /blog/topic/systems/
 topic: systems
 ---

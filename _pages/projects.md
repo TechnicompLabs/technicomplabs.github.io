@@ -1,17 +1,17 @@
 ---
 title: Open-source projects
 permalink: /projects/
-subtitle: Operating system builds, experimental patches, and the design records that explain them.
+subtitle: Source code and design notes for my systems work.
 ---
 ## Technicomp Benchtop Linux
 
-Benchtop is an immutable workstation distribution derived from openSUSE Aeon. Its packages integrate the GNOME desktop with system services. For example, Benchtop Focus Priority tells System76 Scheduler which window has focus so it can adjust the priority of the application at the keyboard.
+Benchtop is an immutable workstation distribution derived from openSUSE Aeon. Its Focus Priority extension tells System76 Scheduler which application has keyboard focus.
 
 [Project overview]({{ '/benchtop/' | relative_url }}) · [Focus Priority and scheduler packages](https://github.com/TechnicompLabs/benchtop-scheduler) · [Development notebook](https://github.com/pauldmartinphd/benchtop-linux-notebook)
 
 ## llama.cpp scheduler experiments
 
-On Galactus, I tested how llama.cpp schedules expert computation across GPUs when model weights reside in system memory. The repository includes the patches, controlled comparisons, and unsuccessful variants. The July patch improved prompt processing for the tested workload. The same test found no improvement in token generation.
+On Galactus, I tested how llama.cpp schedules work across GPUs when model weights reside in system RAM. My July patch improved prompt processing on GLM-5.2. Token generation ran at the same speed.
 
 I later compared an experimental AMD fork called llamda with upstream llama.cpp. The builds identified by revision produced nearly identical throughput in the October comparison, and I withdrew the performance announcement.
 

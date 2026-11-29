@@ -1,7 +1,7 @@
 ---
 title: Dividing four GPUs between two models
 topics: [systems]
-excerpt: Two GPUs per model allowed DeepSeek and GLM to stay resident on Galactus. The notebook records what was measured for each.
+excerpt: Two GPUs per model allowed DeepSeek and GLM to stay resident on Galactus.
 ---
 
 Keeping two models resident on Galactus makes it possible to switch between them without reloading their weights. A DeepSeek load took 298 seconds in one November 9 run. I split the four Radeon Pro V620s between two Project Maya services and used separate benchmarks to choose settings for each.

@@ -1,7 +1,7 @@
 ---
 title: Publications and notebooks
 permalink: /publications/
-subtitle: Here I collect my dissertation, papers I wrote with colleagues, and the notebooks, code, and measurements from my systems work.
+subtitle: My published work and the notebooks behind my current research.
 contents:
   - label: Selected publications
     anchor: selected-publications
@@ -32,7 +32,7 @@ Paul D. Martin, Michael Rushanan, Stephen Checkoway, Matthew Green, and Aviel D.
 
 ## Research notebooks
 
-**Local inference.** The LLM Performance Engineering Notebook records hardware configurations, dated experiments, raw measurements, and patches. The reproduction guide maps individual findings to the procedures used to obtain them.
+**Local inference.** The LLM Performance Engineering Notebook includes raw measurements from Galactus. The reproduction guide gives the procedure for each experiment.
 
 [Experiment index](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/investigations/README.md) · [Reproduction guide](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/REPRODUCE.md) · [Data tables](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/tree/main/results/data) · [Raw logs](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/tree/main/results/raw-logs)
 
