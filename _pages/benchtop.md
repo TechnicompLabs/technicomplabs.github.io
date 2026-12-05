@@ -13,7 +13,7 @@ System updates take effect at the next boot. You can roll back to a previous sna
 
 ## Trying the alpha
 
-On the x86-64 USB image, choose **Create User** to try the workstation from the stick or **Install Benchtop** to run the tik installer. The installer copies accounts created on the stick and offers optional packages for programming or remote administration. On November 28, the experimental Agama network installer booted in a UEFI virtual machine and resolved the packages. The test stopped before disk installation.
+The x86-64 alpha installs over the network from a USB stick, with an installer based on Agama. It offers optional packages for programming or remote administration, and optional disk encryption with a password and the TPM. In December the installer passed in a UEFI virtual machine with Secure Boot and a TPM. I have not yet tested it on physical hardware. The earlier USB image and its tik installer are retired.
 
 | x86-64 hardware | Minimum | Recommended |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ On the x86-64 USB image, choose **Create User** to try the workstation from the 
 | Memory | 16 GB | 32 GB or more |
 | SSD | 256 GB | 1 TB |
 
-[USB image documentation](https://github.com/TechnicompLabs/benchtop-image) · [Installer development](https://github.com/TechnicompLabs/benchtop-installer) · [Build configuration](https://github.com/pauldmartinphd/benchtop-linux-notebook/blob/main/Build%20Configuration.md)
+[Installer](https://github.com/TechnicompLabs/benchtop-installer) · [Build configuration](https://github.com/pauldmartinphd/benchtop-linux-notebook/blob/main/Build%20Configuration.md)
 
 ## Project resources
 
@@ -29,4 +29,4 @@ On the x86-64 USB image, choose **Create User** to try the workstation from the 
 [Benchtop Linux website]({{ site.benchtop_site.url }})
 {% endif %}
 
-[Alpha builds on the openSUSE Build Service](https://download.opensuse.org/pub/opensuse/repositories/home:/technicomp:/benchtop:/images/openSUSE_Tumbleweed/) · [Source repositories](https://github.com/TechnicompLabs) · [Development notebook](https://github.com/pauldmartinphd/benchtop-linux-notebook)
+[Alpha builds on the openSUSE Build Service](https://download.opensuse.org/repositories/home:/technicomp:/benchtop:/installer/images/iso/) · [Source repositories](https://github.com/TechnicompLabs) · [Development notebook](https://github.com/pauldmartinphd/benchtop-linux-notebook)

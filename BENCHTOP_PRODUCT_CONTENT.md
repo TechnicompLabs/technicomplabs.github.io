@@ -19,7 +19,7 @@ Conventions used below:
 - Full name: **Technicomp Benchtop Linux**. Short form: **Benchtop Linux**. Spelled "Technicomp," never "TechniComp."
 - Category: a **stabilized workstation rolling release derived from openSUSE Aeon and built on Tumbleweed**.
 - Relationship of the three openSUSE projects: **Aeon is the direct lineage; Tumbleweed is the distribution base; MicroOS provides the shared transactional infrastructure.** Short form: "Derived from openSUSE Aeon and built on Tumbleweed." Spec-list form: "openSUSE Aeon / Tumbleweed." Explain MicroOS only where the architecture is discussed. (Supersedes the earlier guidance to name MicroOS instead of Aeon.)
-- Lineage: Benchtop is derived from [openSUSE Aeon](https://aeondesktop.org/). The image repository is forked from Aeon's KIWI image description and keeps Aeon's installation and storage work (the tik installer, systemd-repart, LUKS2 with TPM2, read-only snapshots, UEFI and systemd-boot). Credit Aeon plainly; don't make "fork" the product's identity. Benchtop adds a broader workstation toolset, the Blueprint Environment, and its own kernel and desktop release policies.
+- Lineage: Benchtop is derived from [openSUSE Aeon](https://aeondesktop.org/). Its package set is derived from Aeon's, and it keeps Aeon's storage design (LUKS2 with TPM2, read-only snapshots, UEFI and systemd-boot). Until December 2026 it was built as a fork of Aeon's KIWI image and installed with Aeon's installer, tik; it is now installed with Agama. Credit Aeon plainly; don't make "fork" the product's identity. Benchtop adds a broader workstation toolset, the Blueprint Environment, and its own kernel and desktop release policies.
 - Desktop: the **Blueprint Environment** is the complete, integrated GNOME-based desktop experience. The **Blueprint Shell** is only the GNOME Shell layer of it (extensions, Shell configuration, Shell behavior). Neither is a fork of GNOME.
 - GNOME policy: in prose, "**the previous upstream-supported GNOME release**" (or "the previous supported GNOME release"). GNOME's own name for this branch is "old stable," two words; "old-stable" is only GNOME's release-type label. Never write "previous stable," which implies the release is unsupported.
 - Kernel policy: **LTS by default; a current kernel for hardware enablement.**
@@ -42,12 +42,12 @@ Conventions used below:
 
 **Established**
 
-- Status: alpha. Installable images are released.
-- The release targets x86-64 and ARM. The documented self-installing alpha USB image is x86-64.
-- Images are built and published through the openSUSE Build Service: <https://build.opensuse.org/project/show/home:technicomp>
+- Status: alpha. An installer is released.
+- The release targets x86-64 and ARM. The alpha's installer is x86-64.
+- Packages and the installer are built and published through the openSUSE Build Service: <https://build.opensuse.org/project/show/home:technicomp>
 - Source and packaging: <https://github.com/TechnicompLabs>
 - Design notes and build log: <https://github.com/pauldmartinphd/benchtop-linux-notebook>
-- November 28, 2026 alpha: the x86-64 image uses Tumbleweed’s `kernel-default` and GNOME packages, and includes Flatpak support, per-user Flathub setup, and the Homebrew bootstrap command. The custom kernel branches, GNOME old-stable policy, and AppImageHub backend are release targets. The tik USB image remains the documented installation path while the Agama network installer is tested. The November 28 Agama test booted in an emulated UEFI machine and resolved the packages. It stopped before installation. [Installer source](https://github.com/TechnicompLabs/benchtop-installer)
+- December 5, 2026 alpha: the x86-64 system uses Tumbleweed’s `kernel-default` and GNOME packages, and includes Flatpak support, per-user Flathub setup, and the Homebrew bootstrap command. The custom kernel branches, GNOME old-stable policy, and AppImageHub backend are release targets. Installation is by an Agama network installer; the tik USB image is retired. The installer passed in an emulated UEFI machine with Secure Boot and a TPM on December 4 and 5. It has not been tested on physical hardware. [Installer source](https://github.com/TechnicompLabs/benchtop-installer)
 
 ---
 
