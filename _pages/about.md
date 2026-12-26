@@ -30,9 +30,9 @@ Much of my [research]({{ '/research/' | relative_url }}) begins when a computer 
 
 *Sharing that understanding with others.*
 
-In my [computer security course](https://pauldmartin.phd/teaching/) at Johns Hopkins, I use emulation and virtualization to give students systems they can examine and modify. One of the problems I consider in designing a laboratory exercise is how a student can tell whether a change had the intended effect.
+I teach [Security and Privacy in Computing](https://pauldmartin.phd/teaching/) at Johns Hopkins University. In 2026 I redesigned the cryptography portion of the course from the ground up and developed a new module on blockchain.
 
-For example, the installation profile for [Benchtop Linux]({{ '/benchtop/' | relative_url }}) describes how I intend to configure a workstation. To determine which settings took effect, I had to [examine the installed system after it booted]({{ '/blog/2026/12/benchtop-installation/' | relative_url }}). I have made the profile, diagnostic scripts and output available so that a reader can follow the comparison.
+I designed a lab in which students used locally hosted language models for automated reverse engineering and vulnerability assessment. Each student installed a model on their own laptop, made it available to OpenCode through a local API endpoint and configured REA to work with OpenCode.
 
 ## Preservation
 
