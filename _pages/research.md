@@ -5,7 +5,7 @@ subtitle: Technicomp Labs studies how the design of hardware and software affect
 contents:
   - label: Private AI
     anchor: local-inference
-  - label: Linux and software updates
+  - label: Linux Release Engineering
     anchor: technicomp-benchtop-linux-tcbl
   - label: Virtualization
     anchor: virtualization
@@ -20,7 +20,7 @@ The next experiments will examine how much of a research task smaller models run
 
 [Inference and research assistants]({{ '/research/private-ai/' | relative_url }}) · [Results by model]({{ site.data.notebooks.inference.url }}/blob/main/Test%20Results/Models/README.md)
 
-<h2 id="technicomp-benchtop-linux-tcbl">Linux and software updates</h2>
+<h2 id="technicomp-benchtop-linux-tcbl">Linux Release Engineering</h2>
 
 Technicomp Benchtop Linux grew out of a study of the time between publication of a security fix and its availability to users of a Linux distribution.
 
