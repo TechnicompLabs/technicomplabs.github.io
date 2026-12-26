@@ -18,6 +18,8 @@ contents:
 
 I have been an open source enthusiast for 25 years. The ability to examine and modify the software I use has influenced both the way I conduct research and the way I teach. I publish my [source code]({{ '/projects/' | relative_url }}), [lab notebooks]({{ '/notebooks/' | relative_url }}) and measurements so that others can examine my methods, repeat an experiment or pursue a question I left open.
 
+I use the [electronics workshop]({{ '/lab/#electronics' | relative_url }}) to examine hardware and firmware for security vulnerabilities. In my professional work, I use the same equipment to reverse engineer hardware for clients.
+
 ## Discovery
 
 *Advancing our understanding of computing.*
@@ -36,7 +38,7 @@ For example, the installation profile for [Benchtop Linux]({{ '/benchtop/' | rel
 
 *Retaining the knowledge, software, protocols and machines that brought us here.*
 
-I use the [electronics workshop]({{ '/lab/#electronics' | relative_url }}) to restore [historical computers and game consoles]({{ '/collection/' | relative_url }}). I am also interested in how the software and network protocols developed. A protocol specification describes how two machines are supposed to communicate. Running the original software gives me an opportunity to examine how its authors implemented the specification.
+I restore [historical computers and game consoles]({{ '/collection/' | relative_url }}) so that I can run their software on the original hardware. I am particularly interested in how network protocols evolved. A protocol specification describes how two machines are supposed to communicate. With both machines in working order, I can observe how they actually communicate.
 
 ## The experimental record
 

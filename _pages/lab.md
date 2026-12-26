@@ -1,7 +1,7 @@
 ---
 title: Laboratory facilities
 permalink: /lab/
-subtitle: I run inference experiments on a dedicated server and on two mobile workstations. I use the electronics workshop for hardware diagnosis, repair and restoration.
+subtitle: I run inference experiments on a dedicated server and on two mobile workstations. In the electronics workshop I study hardware and firmware, diagnose faults and restore historical computers.
 wide: true
 ---
 <section class="photo-entry" id="galactus">
@@ -30,7 +30,11 @@ wide: true
 </section>
 <section class="photo-entry trail" id="electronics">
   <figure><img src="{{ '/assets/images/lab-overview.jpg' | relative_url }}" width="1600" height="1200" alt="Electronics workshop with bench instruments, component drawers, and rolling tool cabinets"></figure>
-  <div><h2>Electronics bench</h2><p>When I need to examine a board under power I use a programmable supply and an oscilloscope. The adjacent <a href="{{ '/assets/images/lab-bench-window.jpg' | relative_url }}">open test system</a> gives me access to the motherboard while it is running. I use the soldering and hot-air stations for component repair.</p></div>
+  <div>
+    <h2>Electronics bench</h2>
+    <p>I use the bench to reverse engineer hardware for clients, investigate security vulnerabilities and restore <a href="{{ '/collection/' | relative_url }}">computers and game consoles</a> from my collection.</p>
+    <p>I use a programmable supply to power a board and an oscilloscope to examine its signals. The adjacent <a href="{{ '/assets/images/lab-bench-window.jpg' | relative_url }}">open test system</a> gives me access to the motherboard while it is running. I use the soldering and hot-air stations for component repair.</p>
+  </div>
 </section>
 <section class="photo-entry">
   <figure><img src="{{ '/assets/images/lab-staging-bench.jpg' | relative_url }}" width="1600" height="1200" alt="Staging bench with a CRT, flat-panel display, and several computers" loading="lazy"></figure>
