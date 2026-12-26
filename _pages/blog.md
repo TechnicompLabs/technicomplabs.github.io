@@ -1,7 +1,7 @@
 ---
 title: Lab notes
 permalink: /blog/
-subtitle: Dated entries from the lab, with the measurements and experimental records behind them.
+subtitle: Selected experiments, dated by the work they describe. I link each entry to the corresponding measurements or build record.
 ---
 {% include topic-nav.html %}
 {% include post-list.html %}

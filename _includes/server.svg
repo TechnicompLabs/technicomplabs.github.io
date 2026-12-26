@@ -1,0 +1,21 @@
+<svg viewBox="0 0 360 156" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" xmlns="http://www.w3.org/2000/svg">
+  <g class="guides"><path d="M38 27H317M38 123H317M78 17V139M283 17V139"/><path d="M62 32v86m-3 0h6m-6-86h6"/></g>
+  {% for unit in (0..2) %}
+    <g transform="translate(0 {{ unit | times: 33 }})">
+      <g class="solid" stroke-width="1.5">
+        <path d="M78 27h205v30H78zM72 29h6v26h-6zM283 29h6v26h-6z"/>
+        <path d="M84 32h114v20H84zM203 32h52v20h-52z"/>
+      </g>
+      <g stroke-width=".85">
+        <path d="M75 33v4m0 10v4m211-18v4m0 10v4M261 32h15v20h-15z"/>
+        {% for x in (0..5) %}<path d="M{{ x | times: 19 | plus: 84 }} 32v20m3-15h12v11h-12z"/>{% endfor %}
+        {% for y in (0..4) %}<path d="M207 {{ y | times: 3 | plus: 36 }}h44" stroke-dasharray="2 2"/>{% endfor %}
+        <circle cx="268.5" cy="39" r="3"/>
+      </g>
+      <g class="highlight" stroke-width="1.55"><path d="M265 47h2m4 0h1M89 40h4m15 0h4m15 0h4m15 0h4m15 0h4m15 0h4"/></g>
+    </g>
+  {% endfor %}
+  <g class="highlight"><path d="M290 41h14l13-13h9M70 107H46l-12 12H24M290 75h23v29h-23"/>
+    <circle cx="329" cy="28" r="2.3"/><circle cx="21" cy="119" r="2.3"/></g>
+  <path d="M90 123v5h17v-5m147 0v5h17v-5"/>
+</svg>

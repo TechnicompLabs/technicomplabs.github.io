@@ -1,12 +1,12 @@
 ---
-title: Publications and notebooks
+title: Publications
 permalink: /publications/
-subtitle: My published work and the notebooks behind my current research.
+subtitle: Selected papers, my doctoral dissertation and reports from Technicomp Labs.
 contents:
   - label: Selected publications
     anchor: selected-publications
-  - label: Research notebooks
-    anchor: research-notebooks
+  - label: Laboratory reports
+    anchor: laboratory-reports
 ---
 ## Selected publications
 
@@ -14,7 +14,7 @@ contents:
 
 Paul D. Martin, Michael Rushanan, Thomas Tantillo, Christoph U. Lehmann, and Aviel D. Rubin. *ACM Conference on Bioinformatics, Computational Biology, and Health Informatics*, 2016, pp. 58–67. My affiliation on this paper was Harbor Labs.
 
-[Publisher record](https://doi.org/10.1145/2975167.2975173) · [Author-hosted paper (PDF)](https://michaelrushanan.org/pdf/rushanan_beacon_bcb16.pdf)
+[Publisher record](https://doi.org/10.1145/2975167.2975173) · [Beacon+ project](https://pauldmartin.phd/portfolio/beacon-plus/)
 
 ### Securing Medical Devices and Protecting Patient Privacy in the Technological Age of Healthcare
 
@@ -30,12 +30,10 @@ Paul D. Martin, Michael Rushanan, Stephen Checkoway, Matthew Green, and Aviel D.
 
 [Full publication list](https://pauldmartin.phd/publications/)
 
-## Research notebooks
-
-**Local inference.** The LLM Performance Engineering Notebook includes raw measurements from Galactus. The reproduction guide gives the procedure for each experiment.
-
-[Experiment index](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/investigations/README.md) · [Reproduction guide](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/REPRODUCE.md) · [Data tables](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/tree/main/results/data) · [Raw logs](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/tree/main/results/raw-logs)
-
-**Workstation engineering.** The Benchtop Linux notebook documents the operating system’s design and development. The package patterns specify the tools included in the system image.
-
-[Design notebook](https://github.com/pauldmartinphd/benchtop-linux-notebook) · [Dated build log](https://github.com/pauldmartinphd/benchtop-linux-notebook/blob/main/Build%20Log/README.md) · [Package patterns](https://github.com/TechnicompLabs/benchtop-patterns)
+<section id="research-notebooks" class="trail">
+  <h2 id="laboratory-reports">Laboratory reports</h2>
+  <p>I publish individual experiments as <a href="{{ '/blog/' | relative_url }}">lab notes</a>. The <a href="{{ '/notebooks/' | relative_url }}">research notebooks</a> contain the configuration, procedures, test results and raw data.</p>
+  {% assign reports = site.posts | slice: 0, 3 %}
+  {% include post-list.html posts=reports %}
+  <a class="text-link" href="{{ '/blog/' | relative_url }}">All lab notes <span aria-hidden="true">→</span></a>
+</section>

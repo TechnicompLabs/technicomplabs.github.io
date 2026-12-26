@@ -1,37 +1,62 @@
 # Technicomp Labs
 
-Source for [technicomplabs.io](https://technicomplabs.io), a Jekyll site with its own small theme (no remote theme, no JavaScript). The site uses local fonts and photographs of the lab. Dark mode follows the visitor’s system setting.
+Source for [technicomplabs.io](https://technicomplabs.io/). GitHub Pages builds this site with Jekyll. The theme uses local fonts, photographs, inline SVG illustrations and CSS. It follows the reader's light or dark appearance setting and does not require JavaScript.
 
-## Run locally
+## Local preview and checks
 
-```bash
+```sh
 bundle install
-bundle exec jekyll serve --livereload --drafts
+bundle exec jekyll serve --livereload
 ```
 
-Then open http://localhost:4000.
+Open [the local preview](http://localhost:4000/). Add `--drafts` to include work from `_drafts/`.
 
-## Write a post
+```sh
+bundle exec jekyll build --safe
+bundle exec ruby _checks/links.rb
+```
 
-Add `_posts/YYYY-MM-DD-slug.md`:
+The checker validates internal pages, fragments and assets. It also checks GitHub file and directory links against any notebook checkouts beside the website repository. To use a different parent directory, run `bundle exec ruby _checks/links.rb _site /path/to/projects`. It reports missing checkouts and skips those notebooks. It does not make HTTP requests or verify the published branch.
+
+## Organization
+
+- `_data/navigation.yml` controls the main navigation. Keep existing permalinks when changing labels. The Software index uses `/projects/` and the lab notes use `/blog/`.
+- `_pages/research.md` introduces the work by subject. Keep individual experiments with their source notebooks. Use a lab note to explain an experiment in detail.
+- `_data/work.yml` lists the projects on the homepage. Each `art` value names an illustration in `_includes/` without its extension.
+- `_data/notebooks.yml` supplies the notebook directory and the repository URLs used throughout the site. When the virtualization notebook is public, set `infrastructure.url`, revise the summary and add its section links as paths relative to the repository. The directory and infrastructure page will both use the new URL.
+- `_data/qwen.yml` contains the prompt lengths and timings from the [December 8 measurement](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/Lab%20Log/2026-12-08-macbook-qwen4-35b-benchmark.md). The same chart appears on the homepage and in the note.
+
+## Software releases
+
+Create a page in `_pages/` for each application when it is ready to announce. The Software index lists pages marked with `software_type: application` alphabetically. The section stays hidden until the first application appears. Use `published: false` while drafting.
 
 ```yaml
 ---
-title: "Post title"
-excerpt: "One or two sentences shown in the post list."
+title: Application name
+permalink: /software/application-name/
+section: Software
+software_type: application
+subtitle: A brief description of what the application does.
+published: false
+---
+```
+
+The [Benchtop overview](https://technicomplabs.io/benchtop/) retains its own URL. Set `benchtop_site.live` in `_config.yml` when the separate distribution website is available. The background images are from [benchtop-branding](https://github.com/TechnicompLabs/benchtop-branding), licensed under [CC BY-SA 4.0](assets/images/COPYING.artwork.txt).
+
+## Lab notes
+
+Add `_posts/YYYY-MM-DD-slug.md` with the date of the work described. The URL will be `/blog/YYYY/MM/slug/`. Use a topic slug from `_data/topics.yml`.
+
+```yaml
+---
+title: Title of the experiment
+excerpt: A short description of the observation or result.
 topics: [systems]
 ---
 ```
 
-Posts publish at `/blog/YYYY/MM/slug/`. Drafts live in `_drafts/` and only build with `--drafts`.
+## Photographs to add
 
-## Pages
-
-Top-level pages live in `_pages/` with `title`, `permalink`, and an optional `subtitle`. Navigation is `_data/navigation.yml`.
-
-The Benchtop project overview stays at `/benchtop/`. Set `benchtop_site.live` in `_config.yml` once the separate domain serves the distribution website.
-
-## Editorial follow-up
-
-- Photograph Galactus from the open side of the case in diffuse light, showing all four GPUs and their cooling. Keep the uncropped original for the research and facilities pages.
-- For a collection feature, select one restored machine and supply its model, original configuration, upgrades, and a bench photograph. That will support a documented restoration entry.
+- Capture a clean Benchtop desktop and Agama session. Record the build and GNOME version with the images.
+- Photograph Galactus from the open side in diffuse light, including all four GPUs and their cooling.
+- For a restoration entry, record the machine model, original configuration, upgrades and measurements with the bench photographs.

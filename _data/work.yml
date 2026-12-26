@@ -1,0 +1,15 @@
+- title: Private AI
+  field: Performance engineering
+  url: /research/private-ai/
+  art: accelerator
+  summary: I can keep two large language models in memory on Galactus. I am now studying how to divide work among models and how much time I spend checking their answers.
+- title: Benchtop Linux
+  field: Operating systems
+  url: /benchtop/
+  art: workstation
+  summary: I develop and use an immutable Linux workstation derived from openSUSE Aeon. I want to keep my development tools current while controlling when I replace the kernel and desktop.
+- title: Virtualization and storage
+  field: Homelab infrastructure
+  url: /research/infrastructure/
+  art: server
+  summary: The inference service on Galactus uses several terabytes of model files. I moved them out of the container’s root filesystem without changing the paths the service uses.

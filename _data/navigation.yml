@@ -1,12 +1,14 @@
 - title: Research
   url: /research/
-- title: Publications
-  url: /publications/
-- title: Projects
+- title: Software
   url: /projects/
-- title: Facilities
+- title: Notebooks
+  url: /notebooks/
+- title: Laboratory
   url: /lab/
 - title: Collection
   url: /collection/
+- title: Publications
+  url: /publications/
 - title: About
   url: /about/

@@ -1,0 +1,12 @@
+<div class="work-grid">
+  {% for project in site.data.work %}
+    <article>
+      <a class="project-link" href="{{ project.url | relative_url }}">
+        <div class="drawing" aria-hidden="true">{% include {{ project.art }}.svg %}</div>
+        <p class="eyebrow">{{ project.field }}</p>
+        <h3>{{ project.title }} <span aria-hidden="true">→</span></h3>
+      </a>
+      <p>{{ project.summary }}</p>
+    </article>
+  {% endfor %}
+</div>

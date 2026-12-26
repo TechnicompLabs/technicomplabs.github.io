@@ -1,16 +1,36 @@
 ---
 title: Laboratory facilities
 permalink: /lab/
-subtitle: My electronics workshop and the machines I use for performance testing.
+subtitle: I run inference experiments on a dedicated server and on two mobile workstations. I use the electronics workshop for hardware diagnosis, repair and restoration.
 wide: true
 ---
-<section class="photo-entry">
-  <figure><img src="{{ '/assets/images/lab-overview.jpg' | relative_url }}" width="1600" height="1200" alt="Electronics workshop with bench instruments, component drawers, and rolling tool cabinets"></figure>
-  <div><h2>Electronics bench</h2><p>A programmable supply and oscilloscope let me power a board and examine its behavior on the bench. Soldering and hot-air stations support component repair. An open test system beside the instruments keeps the motherboard accessible during diagnosis.</p></div>
+<section class="photo-entry" id="galactus">
+  <figure><a href="{{ '/assets/images/galactus-build.jpg' | relative_url }}"><img src="{{ '/assets/images/galactus-build.jpg' | relative_url }}" width="1200" height="900" alt="Galactus with all four V620s installed and the side of the case removed"></a><figcaption>Galactus during assembly. The four GPUs share a cooling duct.</figcaption></figure>
+  <div>
+    <p class="eyebrow">Inference server</p>
+    <h2>Galactus</h2>
+    <dl class="specs">
+      <div><dt>Processor</dt><dd>AMD EPYC 7713, 64 cores</dd></div>
+      <div><dt>Memory</dt><dd>2 TB DDR4, eight channels</dd></div>
+      <div><dt>GPUs</dt><dd>4 × Radeon Pro V620, about 120 GiB total</dd></div>
+      <div><dt>Storage</dt><dd>ZFS on SATA SSDs</dd></div>
+      <div><dt>Host</dt><dd>Proxmox with Linux containers</dd></div>
+    </dl>
+    <p>Doubling the memory from 1 TB to 2 TB let me keep larger models resident. STREAM measured about 152 GB/s before the upgrade and 148–151 GB/s afterward.</p>
+    <a href="{{ site.data.notebooks.inference.url }}/blob/main/Lab%20Log/2026-08-15-stream-rebaseline-2tb.md">Memory tests</a> · <a href="{{ '/research/infrastructure/' | relative_url }}">Storage and services</a> · <a href="{{ '/research/private-ai/' | relative_url }}">Inference</a>
+  </div>
 </section>
-<section class="photo-entry">
-  <figure><img src="{{ '/assets/images/galactus-build.jpg' | relative_url }}" width="1200" height="900" alt="Galactus during assembly, with its four GPU cards and fan shrouds exposed" loading="lazy"></figure>
-  <div><h2>Galactus</h2><p>This AMD EPYC 7713 server has eight DDR4 memory channels and four Radeon Pro V620 GPUs. Doubling its RAM from 1 TB in July to 2 TB in August let larger models fit. STREAM measured about 152 GB/s before the upgrade and 148–151 GB/s afterward.</p><a class="text-link" href="https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/results/lab-notebook/2026-08-15-stream-rebaseline-2tb.md">Memory configuration and STREAM measurements</a></div>
+<section class="trail">
+  <h2>Mobile workstations</h2>
+  <p>On both laptops the CPU and GPU share memory. Allocating more of it to a model reduces the amount available to the other applications on the machine.</p>
+  <div class="duo">
+    <div><h3>SilverSurfer</h3><p>HP ZBook Ultra G1a with a Ryzen AI Max+ PRO 395 and 128 GB of unified memory. I use it to test Benchtop and to determine which models I can run locally on battery power.</p><a href="{{ site.data.notebooks.inference.url }}/blob/main/Model%20Hosting/Machines/silversurfer/README.md">ZBook measurements</a></div>
+    <div><h3>Magneto</h3><p>14-inch MacBook Pro with an M2 Max, 38 GPU cores and 64 GB of unified memory. I use it to measure inference on Apple silicon and test how an agent delegates work to another model.</p><a href="{{ site.data.notebooks.inference.url }}/blob/main/Model%20Hosting/Machines/magneto/README.md">MacBook measurements</a></div>
+  </div>
+</section>
+<section class="photo-entry trail" id="electronics">
+  <figure><img src="{{ '/assets/images/lab-overview.jpg' | relative_url }}" width="1600" height="1200" alt="Electronics workshop with bench instruments, component drawers, and rolling tool cabinets"></figure>
+  <div><h2>Electronics bench</h2><p>When I need to examine a board under power I use a programmable supply and an oscilloscope. The adjacent <a href="{{ '/assets/images/lab-bench-window.jpg' | relative_url }}">open test system</a> gives me access to the motherboard while it is running. I use the soldering and hot-air stations for component repair.</p></div>
 </section>
 <section class="photo-entry">
   <figure><img src="{{ '/assets/images/lab-staging-bench.jpg' | relative_url }}" width="1600" height="1200" alt="Staging bench with a CRT, flat-panel display, and several computers" loading="lazy"></figure>

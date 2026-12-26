@@ -1,0 +1,24 @@
+<svg viewBox="0 0 360 156" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" xmlns="http://www.w3.org/2000/svg">
+  <g class="guides"><path d="M45 42H323M45 106H320M74 20V132M285 20V132"/><path d="M80 26h198M80 23v6m198-6v6"/></g>
+  <g class="solid" stroke-width="1.5">
+    <path d="M67 37h207l12 9v56h-9l-5 6H77V48z"/>
+    <path d="M74 46h211v56H74z"/>
+    <path d="M58 34h13l7 5v78h-5v-12h-6V39h-9z"/>
+    <path d="M83 51h69v45H83zM210 50h66v47h-66z"/>
+  </g>
+  <g stroke-width=".85">
+    {% for x in (0..14) %}<path d="M{{ x | times: 4 | plus: 91 }} 55v37m123-37v37"/>{% endfor %}
+    <path d="M92 41h18m6 0h8m5 0h28m51 0h23m5 0h21m7 0h7M72 47v49"/>
+    <path d="M69 50h5v11h-5zM69 67h5v11h-5zM69 84h5v11h-5z"/>
+    {% for y in (0..8) %}<path d="M155 {{ y | times: 4 | plus: 57 }}h8m37 0h7"/>{% endfor %}
+    {% for x in (0..8) %}<path d="M{{ x | times: 4 | plus: 165 }} 48v7m0 37v7"/>{% endfor %}
+  </g>
+  <g class="highlight">
+    <path d="M162 54h38v39h-38zM168 60h26v27h-26z"/>
+    <path d="M99 108v7h13v-7m4 0v7h91v-7"/>
+    {% for x in (0..21) %}<path d="M{{ x | times: 4 | plus: 119 }} 109v5"/>{% endfor %}
+    <path d="M175 66h12v14h-12zM198 50l17-17h24M206 114l11 10h39"/>
+    <circle cx="242" cy="33" r="2.3"/><circle cx="259" cy="124" r="2.3"/>
+  </g>
+  <path d="M81 102h185m9-8v-9"/>
+</svg>

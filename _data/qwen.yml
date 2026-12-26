@@ -1,0 +1,7 @@
+# MacBook M2 Max, reported 2026-12-08. Elapsed times in seconds.
+- {prompt: 1K, first: 1.3571, total: 3.1}
+- {prompt: 4K, first: 7.0024, total: 9.4}
+- {prompt: 8K, first: 12.252, total: 14.1}
+- {prompt: 16K, first: 24.4054, total: 26.3}
+- {prompt: 32K, first: 50.2168, total: 52.7}
+- {prompt: 64K, first: 111.6608, total: 114.3}

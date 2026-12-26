@@ -1,7 +1,7 @@
 ---
-title: "Open source infrastructure"
+title: "Linux and virtualization"
 kicker: "Lab notes"
-subtitle: "Open-source software you can run on your own hardware."
+subtitle: "Benchtop Linux, virtual machines, containers and storage."
 permalink: /blog/topic/open-source-infrastructure/
 topic: open-source-infrastructure
 ---

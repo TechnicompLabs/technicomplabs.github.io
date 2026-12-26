@@ -1,0 +1,15 @@
+<figure class="chart">
+  <div class="legend"><span>Time to first token</span><span>Rest of response</span></div>
+  {% for row in site.data.qwen %}
+    <div class="bar-row">
+      <span>{{ row.prompt }}</span>
+      <div class="track" aria-hidden="true">
+        <i style="width:{{ row.first | times: 100.0 | divided_by: 120 }}%"></i>
+        <i style="width:{{ row.total | minus: row.first | times: 100.0 | divided_by: 120 }}%"></i>
+      </div>
+      <span class="visually-hidden">{{ row.first | round: 2 }} seconds to first token, total time </span>
+      <span>{{ row.total }} s</span>
+    </div>
+  {% endfor %}
+  <figcaption>Elapsed time by prompt length, Qwen4-35B-A3B. Each request specified 128 output tokens.</figcaption>
+</figure>

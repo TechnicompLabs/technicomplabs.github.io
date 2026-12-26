@@ -14,4 +14,4 @@ A July comparison on Galactus tested how quickly llama.cpp could read an 8,192-t
 
 The combined change improved prompt processing by 13.7% on the tested build. Token generation measured 5.51 tokens per second both before and after the patch under the same placement. Galactus had 1 TB of system memory for this test.
 
-[Experiment record and benchmark configuration](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/results/lab-notebook/2026-07-21-prefill-patch.md)
+[Experiment record and benchmark configuration]({{ site.data.notebooks.inference.url }}/blob/main/Lab%20Log/2026-07-21-prefill-patch.md)

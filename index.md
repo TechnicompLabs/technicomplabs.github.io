@@ -1,54 +1,53 @@
 ---
 layout: default
 title: Technicomp Labs
-description: Paul D. Martin’s independent, noncommercial computing laboratory.
+description: Paul D. Martin’s independent computer science laboratory. Private AI, Benchtop Linux, virtualization and historical computing.
+image: /assets/images/galactus-build.jpg
 ---
 <section class="cover">
   <div class="wrap cover-grid">
     <div class="cover-intro">
-      <p class="eyebrow">Computer science &amp; engineering</p>
-      <h1>Independent research in computing.</h1>
-      <p class="cover-lede">I’m Paul D. Martin. At Technicomp Labs I study how software performs on real hardware. I also use the workshop to restore historical computers.</p>
-      <a class="button" href="{{ '/research/' | relative_url }}">Explore the research</a>
+      <p class="eyebrow">Independent computer science laboratory</p>
+      <h1>Private AI and<br>open source systems</h1>
+      <p class="cover-lede">I’m Paul D. Martin. I built Galactus to run a private AI assistant for my research and open source projects. I also develop Benchtop Linux, the workstation distribution I use in the lab.</p>
+      <div class="actions">
+        <a class="button" href="{{ '/research/' | relative_url }}">Explore the research <span aria-hidden="true">→</span></a>
+        <a href="{{ '/blog/' | relative_url }}">Lab notes</a>
+      </div>
     </div>
     <figure class="cover-figure">
-      <img src="{{ '/assets/images/lab-bench-window.jpg' | relative_url }}" width="1600" height="1200" alt="Apple IIe and an open test system on adjacent workbenches beneath a window" fetchpriority="high">
-      <figcaption><span>The electronics bench</span><a href="{{ '/lab/' | relative_url }}">Inside the lab</a></figcaption>
+      <img src="{{ '/assets/images/galactus-build.jpg' | relative_url }}" width="1200" height="900" alt="Four Radeon Pro V620s and the cooling fans inside Galactus during assembly" fetchpriority="high">
+      <figcaption><a href="{{ '/lab/#galactus' | relative_url }}"><span>Galactus</span> Inference server <b aria-hidden="true">↗</b></a></figcaption>
     </figure>
   </div>
 </section>
 
 <div class="wrap home-body">
-  <section class="work-section" aria-labelledby="work-title">
-    <div class="section-line"><h2 id="work-title">Selected work</h2></div>
-    <div class="work-grid">
-      <article class="lead-story">
-        <img src="{{ '/assets/images/galactus-build.jpg' | relative_url }}" width="1200" height="900" alt="Four Radeon Pro accelerators installed side by side inside Galactus">
-        <div>
-          <p class="eyebrow">Performance engineering</p>
-          <h3><a href="{{ '/research/#local-inference' | relative_url }}">Faster prompt processing on Galactus</a></h3>
-          <p>GLM-5.2 read an 8,192-token prompt 13.7% faster after I spread the work across four GPUs and removed a scheduler wait.</p>
-          <a class="text-link" href="{{ '/research/#local-inference' | relative_url }}">Read the investigation</a>
-        </div>
-      </article>
-      <div class="side-stories">
-        <article>
-          <p class="eyebrow">Operating systems</p>
-          <h3><a href="{{ '/benchtop/' | relative_url }}">Benchtop Linux</a></h3>
-          <p>A Tumbleweed workstation that boots into a new snapshot after each system update. Applications and additional command-line tools live in the user’s account.</p>
-          <a class="text-link" href="{{ '/benchtop/' | relative_url }}">Explore the project</a>
-        </article>
-        <article>
-          <p class="eyebrow">Computing history</p>
-          <h3><a href="{{ '/collection/' | relative_url }}">The working collection</a></h3>
-          <p>I restore machines from the Apple II to PowerPC towers and test upgrades on the original hardware.</p>
-          <a class="text-link" href="{{ '/collection/' | relative_url }}">Visit the collection</a>
-        </article>
+  <section aria-labelledby="work-title">
+    <div class="section-line"><h2 id="work-title">Current work</h2><a href="{{ '/notebooks/' | relative_url }}">All notebooks <span aria-hidden="true">→</span></a></div>
+    {% include work.html %}
+  </section>
+
+  <section id="reading-title" class="recent" aria-labelledby="notes-title">
+    <div class="section-line"><h2 id="notes-title">Lab notes</h2><a href="{{ '/blog/' | relative_url }}">All notes <span aria-hidden="true">→</span></a></div>
+    <div class="recent-grid">
+      {% assign latest = site.posts | where_exp: "post", "post.url != '/blog/2026/12/qwen-latency/'" | slice: 0, 4 %}
+      {% include post-list.html posts=latest %}
+      <div class="result">
+        <p class="eyebrow">Performance measurement</p>
+        <h3>Waiting for the first token</h3>
+        <p>On my MacBook M2 Max, Qwen4 took 114.3 seconds to answer a 64K prompt. Only 2.6 seconds elapsed after the first token appeared.</p>
+        {% include latency.html %}
+        <a class="text-link" href="{{ '/blog/2026/12/qwen-latency/' | relative_url }}">Read the experiment <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
-  <section class="reading-strip" aria-labelledby="reading-title">
-    <div><h2 id="reading-title">Publications and notebooks</h2><p>My notebooks include the Galactus benchmarks and the Benchtop Linux build log.</p></div>
-    <a class="text-link" href="{{ '/publications/' | relative_url }}">Browse publications and notebooks</a>
+
+  <section class="visit" aria-labelledby="visit-title">
+    <div class="section-line"><h2 id="visit-title">Inside the laboratory</h2></div>
+    <div class="duo">
+      <a href="{{ '/lab/' | relative_url }}"><img src="{{ '/assets/images/lab-overview.jpg' | relative_url }}" alt="Electronics workbench and test instruments" loading="lazy" width="1600" height="1200"><h3>Equipment and facilities <span aria-hidden="true">→</span></h3></a>
+      <a href="{{ '/collection/' | relative_url }}"><img src="{{ '/assets/images/collection-compact-macs.jpg' | relative_url }}" alt="Compact Macs and iMacs in the collection" loading="lazy" width="1600" height="1200"><h3>Historical computing <span aria-hidden="true">→</span></h3></a>
+    </div>
   </section>
 </div>

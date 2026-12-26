@@ -1,0 +1,30 @@
+inference:
+  title: LLM Performance Engineering
+  url: https://github.com/pauldmartinphd/llm-performance-engineering-notebook
+  summary: I record how I place a model in memory, the settings I change between runs and the effect on prompt processing, generation and the time required to complete a task.
+  links:
+    Model hosting: /blob/main/Model%20Hosting/README.md
+    Investigations: /blob/main/Model%20Hosting/Investigations.md
+    Lab log: /blob/main/Lab%20Log/README.md
+    Results by model: /blob/main/Test%20Results/Models/README.md
+    Results by machine: /blob/main/Model%20Hosting/Machines/README.md
+    Reproduction guide: /blob/main/Test%20Results/REPRODUCE.md
+    Data tables: /tree/main/Test%20Results/Data%20Tables
+    Raw data: /tree/main/Test%20Results/Raw%20Data
+benchtop:
+  title: Technicomp Benchtop Linux
+  url: https://github.com/pauldmartinphd/benchtop-linux-notebook
+  summary: I keep the design of each subsystem with the changes I am considering. The build log and installation tests let me determine when a change reached a particular workstation.
+  links:
+    System design: /blob/main/System%20Design/README.md
+    Build and packaging: /blob/main/System%20Design/Build%20and%20Packaging/README.md
+    Build log: /blob/main/Build%20Log/README.md
+    Test results: /blob/main/Test%20Results/README.md
+    Raw data: /tree/main/Test%20Results/Raw%20Data
+infrastructure:
+  title: Virtualization and Homelab Infrastructure
+  summary: I am starting a separate notebook to document how I configure and maintain the servers, virtual machines, containers and storage I use in the lab.
+  # Add the public repository URL and section links here when available.
+  url:
+  related: /research/infrastructure/
+  related_title: Virtualization and storage on Galactus

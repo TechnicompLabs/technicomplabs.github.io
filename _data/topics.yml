@@ -5,8 +5,8 @@
   title: Systems
   blurb: Experiments in system performance and virtualization.
 - slug: open-source-infrastructure
-  title: Open source infrastructure
-  blurb: Open-source software you can run on your own hardware.
+  title: Linux and virtualization
+  blurb: Benchtop Linux, virtual machines, containers and storage.
 - slug: education
   title: Education
   blurb: Technology education, from childhood through adulthood.
