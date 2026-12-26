@@ -1,7 +1,7 @@
 ---
 title: "Linux and virtualization"
 kicker: "Lab notes"
-section: Lab Notes
+section: Blog
 subtitle: "Benchtop Linux, virtual machines, containers and storage."
 permalink: /blog/topic/open-source-infrastructure/
 topic: open-source-infrastructure

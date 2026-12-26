@@ -1,7 +1,7 @@
 ---
 title: "Education"
 kicker: "Lab notes"
-section: Lab Notes
+section: Blog
 subtitle: "Technology education, from childhood through adulthood."
 permalink: /blog/topic/education/
 topic: education

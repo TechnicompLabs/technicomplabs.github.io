@@ -45,7 +45,7 @@ defaults:
       type: posts
     values:
       layout: post
-      section: Lab Notes
+      section: Blog
   - scope:
       path: "_pages"
     values:
