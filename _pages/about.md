@@ -30,9 +30,7 @@ Much of my [research]({{ '/research/' | relative_url }}) begins when a computer 
 
 *Sharing that understanding with others.*
 
-I teach [Security and Privacy in Computing](https://pauldmartin.phd/teaching/) at Johns Hopkins University. In 2026 I redesigned the cryptography portion of the course from the ground up and developed a new module on blockchain.
-
-I designed a lab in which students used locally hosted language models for automated reverse engineering and vulnerability assessment. Each student installed a model on their own laptop, made it available to OpenCode through a local API endpoint and configured REA to work with OpenCode.
+I want my students to be able to reason about computer systems they have never seen before. In my [courses at Johns Hopkins](https://pauldmartin.phd/teaching/), students examine real systems and use the source code to explain what they observe.
 
 ## Preservation
 
