@@ -32,7 +32,7 @@ wide: true
   <figure><img src="{{ '/assets/images/lab-overview.jpg' | relative_url }}" width="1600" height="1200" alt="Electronics workshop with bench instruments, component drawers, and rolling tool cabinets"></figure>
   <div>
     <h2>Electronics bench</h2>
-    <p>I use the bench to reverse engineer hardware for clients, investigate security vulnerabilities and restore <a href="{{ '/collection/' | relative_url }}">computers and game consoles</a> from my collection.</p>
+    <p>I use this bench for hardware hacking, repairs and the restoration of <a href="{{ '/collection/' | relative_url }}">computers and game consoles</a> from my collection. I also investigate security vulnerabilities here and reverse engineer hardware for clients.</p>
     <p>I use a programmable supply to power a board and an oscilloscope to examine its signals. The adjacent <a href="{{ '/assets/images/lab-bench-window.jpg' | relative_url }}">open test system</a> gives me access to the motherboard while it is running. I use the soldering and hot-air stations for component repair.</p>
   </div>
 </section>

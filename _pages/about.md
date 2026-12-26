@@ -18,7 +18,7 @@ contents:
 
 I have been an open source enthusiast for 25 years. The ability to examine and modify the software I use has influenced both the way I conduct research and the way I teach. I publish my [source code]({{ '/projects/' | relative_url }}), [lab notebooks]({{ '/notebooks/' | relative_url }}) and measurements so that others can examine my methods, repeat an experiment or pursue a question I left open.
 
-I use the [electronics workshop]({{ '/lab/#electronics' | relative_url }}) to examine hardware and firmware for security vulnerabilities. In my professional work, I use the same equipment to reverse engineer hardware for clients.
+In the [electronics workshop]({{ '/lab/#electronics' | relative_url }}), I diagnose faults, repair equipment and modify hardware to improve performance or change what a device can do. I also examine hardware and firmware for security vulnerabilities. In my professional work, I use the same tools to reverse engineer hardware for clients.
 
 ## Discovery
 
