@@ -1,6 +1,7 @@
 ---
 title: "Vintage computing"
 kicker: "Lab notes"
+section: Lab Notes
 subtitle: "Restoring and upgrading vintage computers and game consoles, particularly high-end systems."
 permalink: /blog/topic/vintage-computing/
 topic: vintage-computing

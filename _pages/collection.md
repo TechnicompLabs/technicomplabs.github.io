@@ -1,7 +1,7 @@
 ---
 title: Historical computing
 permalink: /collection/
-subtitle: I collect, restore and upgrade computers and game consoles from the late 1970s through the 2000s.
+subtitle: I restore computers and game consoles from the late 1970s through the 2000s. I am interested in the history of the software they ran and the protocols they used to communicate.
 wide: true
 ---
 <section class="collection-lead">

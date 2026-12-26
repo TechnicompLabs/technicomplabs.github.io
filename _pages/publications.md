@@ -1,39 +1,20 @@
 ---
-title: Publications
+title: Publications and lab notes
 permalink: /publications/
-subtitle: Selected papers, my doctoral dissertation and reports from Technicomp Labs.
-contents:
-  - label: Selected publications
-    anchor: selected-publications
-  - label: Laboratory reports
-    anchor: laboratory-reports
+sitemap: false
 ---
-## Selected publications
+{% comment %}Preserve links to the former bibliography and the notebook index.{% endcomment %}
+<section id="selected-publications">
+  <h2>Academic publications</h2>
+  <p>My <a href="https://pauldmartin.phd/publications/">professional website</a> lists my papers, dissertation and patents.</p>
+  <p>
+    <a id="applications-of-secure-location-sensing-in-healthcare" href="https://pauldmartin.phd/publication/2016-secure-location-healthcare">Location sensing in healthcare</a> ·
+    <a id="securing-medical-devices-and-protecting-patient-privacy-in-the-technological-age-of-healthcare" href="https://jscholarship.library.jhu.edu/bitstream/1774.2/39692/1/MARTIN-DISSERTATION-2016.pdf">Dissertation (PDF)</a> ·
+    <a id="classifying-network-protocol-implementation-versions-an-openssl-case-study" href="https://checkoway.net/papers/classifying2013/">OpenSSL technical report</a>
+  </p>
+</section>
 
-### Applications of Secure Location Sensing in Healthcare
-
-Paul D. Martin, Michael Rushanan, Thomas Tantillo, Christoph U. Lehmann, and Aviel D. Rubin. *ACM Conference on Bioinformatics, Computational Biology, and Health Informatics*, 2016, pp. 58–67. My affiliation on this paper was Harbor Labs.
-
-[Publisher record](https://doi.org/10.1145/2975167.2975173) · [Beacon+ project](https://pauldmartin.phd/portfolio/beacon-plus/)
-
-### Securing Medical Devices and Protecting Patient Privacy in the Technological Age of Healthcare
-
-Paul D. Martin. Ph.D. dissertation, Department of Computer Science, Johns Hopkins University, 2016.
-
-[Dissertation (PDF)](https://jscholarship.library.jhu.edu/bitstream/1774.2/39692/1/MARTIN-DISSERTATION-2016.pdf) · [Johns Hopkins seminar](https://www.cs.jhu.edu/seminars/2016/spring/february12/paul-martin/)
-
-### Classifying Network Protocol Implementation Versions: An OpenSSL Case Study
-
-Paul D. Martin, Michael Rushanan, Stephen Checkoway, Matthew Green, and Aviel D. Rubin. Technical Report 13-01, Johns Hopkins University, December 2013.
-
-[Paper and citation](https://checkoway.net/papers/classifying2013/)
-
-[Full publication list](https://pauldmartin.phd/publications/)
-
-<section id="research-notebooks" class="trail">
-  <h2 id="laboratory-reports">Laboratory reports</h2>
-  <p>I publish individual experiments as <a href="{{ '/blog/' | relative_url }}">lab notes</a>. The <a href="{{ '/notebooks/' | relative_url }}">research notebooks</a> contain the configuration, procedures, test results and raw data.</p>
-  {% assign reports = site.posts | slice: 0, 3 %}
-  {% include post-list.html posts=reports %}
-  <a class="text-link" href="{{ '/blog/' | relative_url }}">All lab notes <span aria-hidden="true">→</span></a>
+<section class="trail" id="research-notebooks">
+  <h2 id="laboratory-reports">Technicomp Labs</h2>
+  <p>I describe individual experiments in the <a href="{{ '/blog/' | relative_url }}">lab notes</a>. The <a href="{{ '/notebooks/' | relative_url }}">research notebooks</a> contain the configurations, test procedures, measurements and raw data.</p>
 </section>

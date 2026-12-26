@@ -85,8 +85,13 @@ figcaption { color: var(--muted); font-size: .88rem; line-height: 1.5; margin-to
 .cover-grid { display: grid; align-items: center; grid-template-columns: 55% 1fr; }
 .cover-intro { padding-block: clamp(3.25rem, 5.35vw, 5.4rem); }
 .cover .eyebrow { display: flex; align-items: center; gap: .91rem; font-size: clamp(.72rem, .98vw, .85rem); color: var(--copper); }
+.cover .eyebrow a, .signature a { color: inherit; text-decoration: none; }
+.cover .eyebrow a:hover, .signature a:hover { text-decoration: underline; }
+.signature { font: 500 1.15rem/1.45 var(--serif); margin: 1rem 0 0; }
+.cover .signature { display: flex; align-items: center; gap: .65rem; }
+.cover .signature::before { content: ""; width: 1.55rem; border-top: 1px solid var(--copper); }
 .cover .eyebrow::before { content: ""; width: 2.3rem; height: 2px; background: currentColor; }
-.cover h1 { color: var(--light); font-size: clamp(3rem, 5.55vw, 5.3rem); line-height: 1.03; letter-spacing: -.046em; margin: 1.3rem 0 1.45rem; text-wrap: initial; }
+.cover h1 { color: var(--light); font-size: clamp(2.75rem, 5.05vw, 4.85rem); line-height: 1.03; letter-spacing: -.046em; margin: 1.3rem 0 1.45rem; text-wrap: initial; }
 .cover-lede { text-wrap: pretty; font-size: clamp(1.04rem, 1.42vw, 1.26rem); max-width: min(49ch,90%); color: #e0eae8; line-height: 1.6; }
 .actions { display: flex; gap: 1rem 1.8rem; flex-wrap: wrap; align-items: center; margin-top: 1.85rem; }
 .actions a { font-size: .97rem; font-weight: 600; color: var(--light); }
@@ -208,7 +213,7 @@ dt { font-weight: 650; }
   .with-contents { display: block; }
   .contents { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; position: static; margin-bottom: 2rem; }
   .cover-intro { padding-block: 2.4rem; }
-  .cover h1 { font-size: 5.95vw; }
+  .cover h1 { font-size: 5.35vw; }
   .cover .eyebrow::before { display: none; }
   .work-grid { grid-template-columns: minmax(0,1fr); }
   .work-grid article { display: grid; column-gap: 1.65rem; grid-template-columns: 38% 1fr; }
@@ -219,7 +224,7 @@ dt { font-weight: 650; }
 }
 @media (max-width: 46rem) {
   .cover-grid { display: block; }
-  .cover h1 { font-size: clamp(2rem, 9.75vw, 3.95rem); margin-block: 1rem; }
+  .cover h1 { font-size: clamp(1.65rem, 8.65vw, 3.95rem); margin-block: 1rem; }
   .cover .eyebrow { font-size: clamp(.635rem, 2.7vw, .8rem); }
   .cover-lede { max-width: 55ch; }
   .actions { margin-top: 1.4rem; gap: 1rem; }

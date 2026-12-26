@@ -1,6 +1,7 @@
 ---
 title: "Systems"
 kicker: "Lab notes"
+section: Lab Notes
 subtitle: "Experiments in system performance and virtualization."
 permalink: /blog/topic/systems/
 topic: systems

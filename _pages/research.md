@@ -38,6 +38,6 @@ I use virtual machines to repeat installations on a known disk configuration and
 
 <h2 id="historical-systems">Historical computing</h2>
 
-I restore computers and game consoles from the late 1970s through the 2000s. I am particularly interested in the performance of the fastest configurations available in each generation and in what I can still do with the original hardware.
+I study the history of computing through the hardware, software and protocols of earlier systems. Restoring a machine lets me run software on the hardware for which its authors wrote it. I am particularly interested in the performance of the fastest configurations available in each generation.
 
 [The computing collection]({{ '/collection/' | relative_url }}) · [Electronics workshop]({{ '/lab/#electronics' | relative_url }})

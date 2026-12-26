@@ -1,6 +1,6 @@
 title: "Technicomp Labs"
-tagline: "Computer systems research and engineering"
-description: "Paul D. Martin’s independent laboratory for computer systems research, software development and historical computing."
+tagline: "An Open Laboratory for Computer Science"
+description: "Technicomp Labs is an open laboratory for computer science led by Paul D. Martin, Ph.D. Its work spans research, education and digital preservation."
 url: "https://technicomplabs.io"
 baseurl: ""
 author: "Paul D. Martin, Ph.D."
@@ -45,6 +45,7 @@ defaults:
       type: posts
     values:
       layout: post
+      section: Lab Notes
   - scope:
       path: "_pages"
     values:

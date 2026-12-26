@@ -1,18 +1,19 @@
 ---
 layout: default
 title: Technicomp Labs
-description: Paul D. Martin’s independent computer science laboratory. Private AI, Benchtop Linux, virtualization and historical computing.
+description: An open laboratory for computer science led by Paul D. Martin, Ph.D. Explore research notebooks, open source software, teaching and the history of computing.
 image: /assets/images/galactus-build.jpg
 ---
 <section class="cover">
   <div class="wrap cover-grid">
     <div class="cover-intro">
-      <p class="eyebrow">Independent computer science laboratory</p>
-      <h1>Private AI and<br>open source systems</h1>
-      <p class="cover-lede">I’m Paul D. Martin. I built Galactus to run a private AI assistant for my research and open source projects. I also develop Benchtop Linux, the workstation distribution I use in the lab.</p>
+      <p class="eyebrow"><span><a href="{{ '/about/#discovery' | relative_url }}">Discovery</a> · <a href="{{ '/about/#education' | relative_url }}">Education</a> · <a href="{{ '/about/#preservation' | relative_url }}">Preservation</a></span></p>
+      <h1>{{ site.tagline | replace: ' for ', '<br>for ' }}</h1>
+      <p class="cover-lede">I build computer systems, design experiments for my students and restore older machines to study the history of their software and network protocols. I share my source code and lab notebooks so others can repeat the experiments.</p>
+      <p class="signature"><a href="{{ '/about/#paul-d-martin' | relative_url }}">{{ site.author }}</a></p>
       <div class="actions">
         <a class="button" href="{{ '/research/' | relative_url }}">Explore the research <span aria-hidden="true">→</span></a>
-        <a href="{{ '/blog/' | relative_url }}">Lab notes</a>
+        <a href="{{ '/about/' | relative_url }}">About the lab</a>
       </div>
     </div>
     <figure class="cover-figure">
