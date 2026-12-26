@@ -1,7 +1,7 @@
 ---
 title: Separating model storage from the inference container
 topics: [open-source-infrastructure, systems]
-excerpt: I moved 271 files to a separate ZFS dataset on Galactus and retained the path used by the running software.
+excerpt: Moving 271 files to a separate ZFS dataset on Galactus left the model paths inside the container unchanged.
 ---
 The models on Galactus occupied approximately 3.7 TiB in the root filesystem of the Proxmox container that ran Maya and Open WebUI. Kimi K3 alone accounted for 2.3 TiB. I wanted to administer the files independently of the container without changing the model paths in each configuration.
 

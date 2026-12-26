@@ -1,7 +1,7 @@
 ---
 title: About Technicomp Labs
 permalink: /about/
-subtitle: I run Technicomp Labs as an independent, noncommercial laboratory for computer science research, education and preservation.
+subtitle: Technicomp Labs is an independent, noncommercial laboratory for computer science research, education and the preservation of computing history.
 contents:
   - label: Discovery
     anchor: discovery
@@ -16,37 +16,39 @@ contents:
 ---
 <h2 id="the-laboratory">An open laboratory</h2>
 
-I have been an open source enthusiast for 25 years. The ability to examine and modify the software I use has influenced both the way I conduct research and the way I teach. I publish my [source code]({{ '/projects/' | relative_url }}), [lab notebooks]({{ '/notebooks/' | relative_url }}) and measurements so that others can examine my methods, repeat an experiment or pursue a question I left open.
+[Paul D. Martin, Ph.D.]({{ '/about/#paul-d-martin' | relative_url }}) leads Technicomp Labs. The lab publishes [source code]({{ '/projects/' | relative_url }}), [research notebooks]({{ '/notebooks/' | relative_url }}) and measurements. Readers can examine how a system was configured, repeat an experiment or pursue a question the original investigation left open.
 
-In the [electronics workshop]({{ '/lab/#electronics' | relative_url }}), I diagnose faults, repair equipment and modify hardware to improve performance or change what a device can do. I also examine hardware and firmware for security vulnerabilities. In my professional work, I use the same tools to reverse engineer hardware for clients.
+The [electronics workshop]({{ '/lab/#electronics' | relative_url }}) supports repairs and hardware modifications to improve performance or change what a device can do. Dr. Martin uses the same instruments to examine hardware and firmware for security vulnerabilities. In his professional work, he also uses the workshop to reverse engineer hardware for clients.
 
 ## Discovery
 
 *Advancing our understanding of computing.*
 
-Much of my [research]({{ '/research/' | relative_url }}) begins when a computer system behaves differently than I expected. I examine the software and the hardware on which it runs, then design experiments to distinguish among the possible explanations for what I observed.
+Much of the lab’s [research]({{ '/research/' | relative_url }}) begins when a computer system behaves differently than expected. Repeating a measurement while varying one part of the system at a time helps distinguish among competing explanations.
 
 ## Education
 
 *Sharing that understanding with others.*
 
-I want my students to be able to reason about computer systems they have never seen before. In my [courses at Johns Hopkins](https://pauldmartin.phd/teaching/), students examine real systems and use the source code to explain what they observe.
+Students in [Dr. Martin’s courses at Johns Hopkins](https://pauldmartin.phd/teaching/) examine working systems and use the source code to explain what they observe. The goal is for students to apply the same reasoning to a system they have never seen before.
 
 ## Preservation
 
 *Retaining the knowledge, software, protocols and machines that brought us here.*
 
-I restore [historical computers and game consoles]({{ '/collection/' | relative_url }}) so that I can run their software on the original hardware. I am particularly interested in how network protocols evolved. A protocol specification describes how two machines are supposed to communicate. With both machines in working order, I can observe how they actually communicate.
+Restoring [computers and game consoles]({{ '/collection/' | relative_url }}) makes it possible to run their software on the original hardware. These machines also offer a way to study the evolution of network protocols. A specification describes how two machines should communicate. Connecting them reveals how they actually communicate.
 
 ## The experimental record
 
-I keep [research notebooks]({{ '/notebooks/' | relative_url }}) so that I can return to a project months later and determine how I configured the system and why. I retain the results of unsuccessful experiments for much the same reason. In the [lab notes]({{ '/blog/' | relative_url }}) I describe individual investigations in enough detail for my students and other readers to follow the work.
+The [research notebooks]({{ '/notebooks/' | relative_url }}) describe each system as it runs today. Dated entries document what changed, why it changed and which experiments proved unsuccessful. The [lab notes]({{ '/blog/' | relative_url }}) describe individual investigations and link to the measurements.
 
 <h2 id="paul-d-martin">{{ site.author }}</h2>
 
 <img class="portrait" src="{{ '/assets/images/bio-photo.jpg' | relative_url }}" alt="{{ site.author }}" width="446" height="446" loading="lazy">
 
-I am Chief Scientist at Harbor Experts. I also teach programming and computer security as a Lecturer in the Department of Computer Science at Johns Hopkins University.
+I have been an open source enthusiast for 25 years. The ability to examine and modify the software I use has shaped both my research and the way I teach.
+
+I am Chief Scientist at Harbor Experts and a Lecturer in the Department of Computer Science at Johns Hopkins University, where I teach programming and computer security.
 
 I earned my B.S., M.S.E. and Ph.D. in Computer Science at Johns Hopkins. My doctoral research with Aviel D. Rubin concerned medical device security and patient privacy.
 

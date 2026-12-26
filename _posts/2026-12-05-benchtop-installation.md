@@ -1,7 +1,7 @@
 ---
 title: Checking a Benchtop installation after the first boot
 topics: [open-source-infrastructure]
-excerpt: I installed Benchtop twice in the same virtual machine to check which changes to the Agama profile reached the installed system.
+excerpt: Two installations in the same virtual machine showed which changes to the Agama profile took effect on first boot.
 ---
 On December 4 I installed [Technicomp Benchtop Linux]({{ '/benchtop/' | relative_url }}) in a virtual machine with UEFI Secure Boot and a TPM. Agama completed the installation and I logged in to GNOME. I wanted to determine which of the settings I had specified in the installation profile had actually taken effect.
 

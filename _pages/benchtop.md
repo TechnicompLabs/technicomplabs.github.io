@@ -3,7 +3,7 @@ title: Technicomp Benchtop Linux
 permalink: /benchtop/
 section: Software
 kicker: Workstation distribution · x86-64 alpha
-subtitle: I use the Benchtop Linux alpha on my own computers to examine firmware, build software and run virtual machines. It is an immutable GNOME workstation distribution based on openSUSE Tumbleweed.
+subtitle: Benchtop is an immutable Linux workstation distribution based on openSUSE Tumbleweed. The lab uses the alpha for firmware analysis, software development and virtualization.
 image: /assets/images/tc-benchtop-board.png
 contents:
   - label: Workstation design
@@ -23,17 +23,19 @@ contents:
 
 ## The workstation
 
-I started Benchtop while [studying the delivery of security updates]({{ '/research/#technicomp-benchtop-linux-tcbl' | relative_url }}). I wanted to keep my development tools current, but I also wanted to decide when to change the kernel or install a new version of GNOME. A driver update in the middle of a series of measurements can affect the comparison.
+Benchtop grew out of [research on the delivery of security updates]({{ '/research/#technicomp-benchtop-linux-tcbl' | relative_url }}). A driver update in the middle of an experiment can affect the comparison between runs. Benchtop aims to give developers control over when to update the kernel or desktop while keeping their development tools current.
 
-I derived the initial package selection from openSUSE Aeon and use the tested openSUSE Tumbleweed snapshot to build the installation medium and packages. The alpha uses Tumbleweed’s kernel and GNOME. I plan to maintain an upstream long-term support kernel and the preceding GNOME release for as long as upstream supports it. I also want to offer a current kernel for newer hardware.
+The initial package selection came from openSUSE Aeon. The lab builds the installation medium and packages from the tested openSUSE Tumbleweed snapshot. The alpha ships with Tumbleweed’s kernel and GNOME.
+
+The plan is to offer an upstream long-term support kernel and retain the preceding GNOME release for as long as upstream supports it. A current kernel would remain available for newer hardware.
 
 [Distribution design]({{ repo }}/blob/main/System%20Design/System%20Core/Distro%20Vision.md) · [Desktop and input]({{ repo }}/blob/main/System%20Design/UX%20and%20Desktop/README.md)
 
 ## Applications and updates
 
-The root filesystem is read-only. I use `transactional-update` to apply changes to a new Btrfs snapshot. On the next boot I can use the updated system or return to a previous snapshot.
+The root filesystem is read-only. `transactional-update` applies system changes to a new Btrfs snapshot. At the next boot, the user can start the updated system or return to a previous snapshot.
 
-I install desktop applications from Flathub with GNOME Software. The first time I run `brew`, Benchtop sets up Homebrew in my account. This allows me to install additional command line tools without creating a new system snapshot. I am also considering an AppImage backend for GNOME Software.
+GNOME Software installs desktop applications from Flathub. The first time a user runs `brew`, Benchtop sets up Homebrew in that account. The user can then install command-line tools without creating a system snapshot. An AppImage backend for GNOME Software is under consideration.
 
 ## Trying the alpha
 
@@ -47,9 +49,9 @@ The ISO boots the Agama network installer. Agama downloads the selected packages
 | Memory | 16 GB | 32 GB or more |
 | SSD | 256 GB | 1 TB |
 
-I use a display of at least 1920 × 1080 and hardware acceleration for GNOME on Wayland as my test baseline. Smaller systems may run the distribution.
+The lab tests GNOME on Wayland with hardware acceleration and a display resolution of at least 1920 × 1080. The distribution may also run on systems below these specifications.
 
-In December I [installed two successive builds]({{ '/blog/2026/12/benchtop-installation/' | relative_url }}) in a UEFI virtual machine with Secure Boot and a TPM. I retired the earlier self-installing image and its tik installer on December 5.
+The [December installation tests]({{ '/blog/2026/12/benchtop-installation/' | relative_url }}) covered two successive builds in a UEFI virtual machine with Secure Boot and a TPM. The lab retired the earlier self-installing image and its tik installer on December 5.
 
 ## Project resources
 

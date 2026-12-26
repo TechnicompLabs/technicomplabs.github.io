@@ -1,7 +1,7 @@
 ---
 title: Laboratory facilities
 permalink: /lab/
-subtitle: I run inference experiments on a dedicated server and on two mobile workstations. In the electronics workshop I study hardware and firmware, diagnose faults and restore historical computers.
+subtitle: A dedicated server and two mobile workstations support inference experiments. The electronics workshop houses the instruments and tools for hardware analysis, repair and restoration.
 wide: true
 ---
 <section class="photo-entry" id="galactus">
@@ -17,7 +17,7 @@ wide: true
       <div><dt>SATA</dt><dd>8 × 7.68&nbsp;TB SSDs, ZFS RAIDZ2 (46.08&nbsp;TB nominal)</dd></div>
       <div><dt>Host</dt><dd>Proxmox with Linux containers</dd></div>
     </dl>
-    <p>Doubling the memory from 1 TB to 2 TB let me keep larger models resident. STREAM measured about 152 GB/s before the upgrade and 148–151 GB/s afterward.</p>
+    <p>Doubling system memory from 1 TB to 2 TB allowed larger models to remain in RAM. STREAM measured about 152 GB/s before the upgrade and 148–151 GB/s afterward.</p>
     <a href="{{ site.data.notebooks.inference.url }}/blob/main/Lab%20Log/2026-08-15-stream-rebaseline-2tb.md">Memory tests</a> · <a href="{{ '/research/infrastructure/' | relative_url }}">Storage and services</a> · <a href="{{ '/research/private-ai/' | relative_url }}">Inference</a>
   </div>
 </section>
@@ -25,16 +25,16 @@ wide: true
   <h2>Mobile workstations</h2>
   <p>On both laptops the CPU and GPU share memory. Allocating more of it to a model reduces the amount available to the other applications on the machine.</p>
   <div class="duo">
-    <div><h3>SilverSurfer</h3><p>HP ZBook Ultra G1a with a Ryzen AI Max+ PRO 395 and 128 GB of unified memory. I use it to test Benchtop and to determine which models I can run locally on battery power.</p><a href="{{ site.data.notebooks.inference.url }}/blob/main/Model%20Hosting/Machines/silversurfer/README.md">ZBook measurements</a></div>
-    <div><h3>Magneto</h3><p>14-inch MacBook Pro with an M2 Max, 38 GPU cores and 64 GB of unified memory. I use it to measure inference on Apple silicon and test how an agent delegates work to another model.</p><a href="{{ site.data.notebooks.inference.url }}/blob/main/Model%20Hosting/Machines/magneto/README.md">MacBook measurements</a></div>
+    <div><h3>SilverSurfer</h3><p>The HP ZBook Ultra G1a has a Ryzen AI Max+ PRO 395 and 128 GB of unified memory. It serves as a Benchtop test system and a platform for measuring local inference on battery power.</p><a href="{{ site.data.notebooks.inference.url }}/blob/main/Model%20Hosting/Machines/silversurfer/README.md">ZBook measurements</a></div>
+    <div><h3>Magneto</h3><p>The 14-inch MacBook Pro has an M2 Max with 38 GPU cores and 64 GB of unified memory. Experiments on this machine measure inference on Apple silicon and test how an agent delegates work to another model.</p><a href="{{ site.data.notebooks.inference.url }}/blob/main/Model%20Hosting/Machines/magneto/README.md">MacBook measurements</a></div>
   </div>
 </section>
 <section class="photo-entry trail" id="electronics">
   <figure><img src="{{ '/assets/images/lab-overview.jpg' | relative_url }}" width="1600" height="1200" alt="Electronics workshop with bench instruments, component drawers, and rolling tool cabinets"></figure>
   <div>
     <h2>Electronics bench</h2>
-    <p>I use this bench for hardware hacking, repairs and the restoration of <a href="{{ '/collection/' | relative_url }}">computers and game consoles</a> from my collection. I also investigate security vulnerabilities here and reverse engineer hardware for clients.</p>
-    <p>I use a programmable supply to power a board and an oscilloscope to examine its signals. The adjacent <a href="{{ '/assets/images/lab-bench-window.jpg' | relative_url }}">open test system</a> gives me access to the motherboard while it is running. I use the soldering and hot-air stations for component repair.</p>
+    <p>The bench supports hardware hacking, repairs and the restoration of <a href="{{ '/collection/' | relative_url }}">computers and game consoles</a>. The same instruments help identify security vulnerabilities in hardware and firmware. Dr. Martin also uses the bench to reverse engineer hardware for clients.</p>
+    <p>A programmable power supply and an oscilloscope share the bench with soldering and hot-air rework stations. The adjacent <a href="{{ '/assets/images/lab-bench-window.jpg' | relative_url }}">open test system</a> provides access to the motherboard for measurements while the computer runs.</p>
   </div>
 </section>
 <section class="photo-entry">

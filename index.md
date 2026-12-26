@@ -9,8 +9,8 @@ image: /assets/images/galactus-build.jpg
     <div class="cover-intro">
       <p class="eyebrow"><span><a href="{{ '/about/#discovery' | relative_url }}">Discovery</a> · <a href="{{ '/about/#education' | relative_url }}">Education</a> · <a href="{{ '/about/#preservation' | relative_url }}">Preservation</a></span></p>
       <h1>{{ site.tagline | replace: ' for ', '<br>for ' }}</h1>
-      <p class="cover-lede">I build computer systems, design experiments for my students and restore older machines to study the history of their software and network protocols. I share my source code and lab notebooks so others can repeat the experiments.</p>
-      <p class="signature"><a href="{{ '/about/#paul-d-martin' | relative_url }}">{{ site.author }}</a></p>
+      <p class="cover-lede">Technicomp Labs builds new computer systems and restores older ones to study how hardware, software and network protocols work together. The lab publishes its source code, measurements and notebooks so students and other researchers can repeat the experiments.</p>
+      <p class="signature"><span>Led by <a href="{{ '/about/#paul-d-martin' | relative_url }}">{{ site.author }}</a></span></p>
       <div class="actions">
         <a class="button" href="{{ '/research/' | relative_url }}">Explore the research <span aria-hidden="true">→</span></a>
         <a href="{{ '/about/' | relative_url }}">About the lab</a>
@@ -37,7 +37,7 @@ image: /assets/images/galactus-build.jpg
       <div class="result">
         <p class="eyebrow">Performance measurement</p>
         <h3>Waiting for the first token</h3>
-        <p>On my MacBook M2 Max, Qwen4 took 114.3 seconds to answer a 64K prompt. Only 2.6 seconds elapsed after the first token appeared.</p>
+        <p>On a MacBook Pro with an M2 Max, Qwen4 took 114.3 seconds to answer a 64K prompt. Only 2.6 seconds elapsed after the first token appeared.</p>
         {% include latency.html %}
         <a class="text-link" href="{{ '/blog/2026/12/qwen-latency/' | relative_url }}">Read the experiment <span aria-hidden="true">→</span></a>
       </div>

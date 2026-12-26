@@ -18,6 +18,12 @@ bundle exec ruby _checks/links.rb
 
 The checker validates internal pages, fragments and assets. It also checks GitHub file and directory links against any notebook checkouts beside the website repository. To use a different parent directory, run `bundle exec ruby _checks/links.rb _site /path/to/projects`. It reports missing checkouts and skips those notebooks. It does not make HTTP requests or verify the published branch.
 
+## Editorial voice
+
+Describe the lab’s work in the third person on the homepage and research pages. On the software and facilities pages, lead with what a system does and distinguish its current configuration from plans. Attribute personal decisions and professional work to Paul D. Martin, Ph.D.
+
+Use the first person singular in the lab notes, research notebooks, personal introduction on About and signed reflections on the collection. Keep post excerpts descriptive since they also appear on the homepage. Reserve “we” for actual collaborations.
+
 ## Organization
 
 - `_data/navigation.yml` controls the main navigation. Keep existing permalinks when changing labels. The Software index uses `/projects/` and the lab notes use `/blog/`.
