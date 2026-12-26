@@ -7,7 +7,7 @@ contents:
     anchor: local-inference
   - label: Linux Release Engineering
     anchor: technicomp-benchtop-linux-tcbl
-  - label: Virtualization
+  - label: Emulation and Virtualization
     anchor: virtualization
   - label: Historical computing
     anchor: historical-systems
@@ -30,9 +30,11 @@ The timing of updates also matters on a research workstation. Replacing a driver
 
 [Benchtop Linux]({{ '/benchtop/' | relative_url }}) · [Workstation design]({{ site.data.notebooks.benchtop.url }}/blob/main/System%20Design/System%20Core/Distro%20Vision.md)
 
-## Virtualization
+<h2 id="virtualization">Emulation and Virtualization</h2>
 
-Virtual machines allow successive installation tests to start with the same disk and firmware configuration. Linux containers let several services on Galactus use different software libraries while sharing the same processor and memory. Comparing memory bandwidth on the host and inside a container established a baseline for the inference experiments.
+For the [Benchtop installation tests]({{ '/blog/2026/12/benchtop-installation/' | relative_url }}), QEMU emulated an x86-64 PC on a Mac with Apple silicon. Two successive builds used the same virtual disk and firmware settings.
+
+Linux containers let several services on Galactus use different software libraries while sharing the same processor and memory. Comparing memory bandwidth on the host and inside a container established a baseline for the inference experiments.
 
 [Virtualization and homelab infrastructure]({{ '/research/infrastructure/' | relative_url }})
 
