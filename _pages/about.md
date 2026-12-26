@@ -22,7 +22,7 @@ I have been an open source enthusiast for 25 years. The ability to examine and m
 
 *Advancing our understanding of computing.*
 
-I built [Galactus]({{ '/lab/#galactus' | relative_url }}) to run a private AI assistant for my research and software projects. When I tried to improve its performance, I found that a change to the way llama.cpp scheduled work on four GPUs [improved prompt processing by 13.7%]({{ '/blog/2026/07/galactus-prefill/' | relative_url }}). The model generated its answer at the same rate as before. Measuring those operations separately allowed me to determine which part of a request the change affected.
+Much of my [research]({{ '/research/' | relative_url }}) begins when a computer system behaves differently than I expected. I examine the software and the hardware on which it runs, then design experiments to distinguish among the possible explanations for what I observed.
 
 ## Education
 
