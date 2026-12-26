@@ -18,7 +18,7 @@ image: /assets/images/galactus-build.jpg
 {% assign repo = site.data.notebooks.inference.url %}
 ## Model placement
 
-The [Kimi K2.5 model]({{ repo }}/blob/main/Test%20Results/Models/kimi-k2.5.md) I first ran on [Galactus]({{ '/lab/#galactus' | relative_url }}) occupied 579 GiB. All four GPUs together had about 120 GiB of usable memory. At the highest rate I measured in March, it would have taken 250 seconds to generate 1,000 tokens. Since most of the weights had to remain in system RAM, I began measuring the effect of memory bandwidth on generation.
+The [Kimi K2.5 model]({{ repo }}/blob/main/Test%20Results/Models/kimi-k2.5.md) I first ran on [Galactus]({{ '/lab/#galactus' | relative_url }}) occupied 579 GiB. Each of the four GPUs has 32 GB of VRAM. [llama.cpp reported 30,704 MiB per GPU]({{ repo }}/blob/main/Lab%20Log/2026-07-14-0700-baselines-and-memory-bandwidth.md). At the highest rate I measured in March, it would have taken 250 seconds to generate 1,000 tokens. Since most of the weights had to remain in system RAM, I began measuring the effect of memory bandwidth on generation.
 
 With Qwen 3.5 397B, I replaced the mixed memory modules and kept the experts from the same 24 layers on the GPUs. Generation increased from 8.5 to between 12.4 and 12.7 tokens per second. Later, I [modified the llama.cpp scheduler]({{ '/blog/2026/07/galactus-prefill/' | relative_url }}) to overlap work on the four cards. Removing a wait improved the rate at which GLM-5.2 processed a prompt, with no measurable change in generation.
 

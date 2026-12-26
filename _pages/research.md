@@ -14,7 +14,7 @@ contents:
 ---
 <h2 id="local-inference">Private AI</h2>
 
-The first model I ran on Galactus occupied 579 GiB. The four GPUs together had about 120 GiB of memory. I began by measuring how much time the processor spent reading weights from system memory and transferring data to the GPUs. I now use the server to host a personal assistant for my research and software development.
+The first model I ran on Galactus occupied 579 GiB. The four GPUs have a combined 128 GB of VRAM. I began by measuring how much time the processor spent reading weights from system memory and transferring data to the GPUs. I now use the server to host a personal assistant for my research and software development.
 
 I am now interested in how much of a research task I can assign to smaller models running on several machines. For example, I can check that a quotation occurs on a particular page of a paper. Determining whether the quotation supports a statement in a report requires me to consider the context in which the author made it. I want to account for the time I spend checking that work when I compare models.
 

@@ -10,10 +10,11 @@ wide: true
     <p class="eyebrow">Inference server</p>
     <h2>Galactus</h2>
     <dl class="specs">
-      <div><dt>Processor</dt><dd>AMD EPYC 7713, 64 cores</dd></div>
-      <div><dt>Memory</dt><dd>2 TB DDR4, eight channels</dd></div>
-      <div><dt>GPUs</dt><dd>4 × Radeon Pro V620, about 120 GiB total</dd></div>
-      <div><dt>Storage</dt><dd>ZFS on SATA SSDs</dd></div>
+      <div><dt>Processor</dt><dd>AMD EPYC&nbsp;7713 (64 Zen&nbsp;3 cores, 128&nbsp;threads)</dd></div>
+      <div><dt>Memory</dt><dd>2&nbsp;TB DDR4-2933 (8 × 256&nbsp;GB, 8&nbsp;channels)</dd></div>
+      <div><dt>GPUs</dt><dd>4 × AMD Radeon PRO&nbsp;V620<br>32&nbsp;GB of VRAM per GPU (128&nbsp;GB total)</dd></div>
+      <div><dt>NVMe</dt><dd>2 × 4&nbsp;TB SSDs, ZFS RAIDZ1 (4&nbsp;TB nominal)</dd></div>
+      <div><dt>SATA</dt><dd>8 × 7.68&nbsp;TB SSDs, ZFS RAIDZ2 (46.08&nbsp;TB nominal)</dd></div>
       <div><dt>Host</dt><dd>Proxmox with Linux containers</dd></div>
     </dl>
     <p>Doubling the memory from 1 TB to 2 TB let me keep larger models resident. STREAM measured about 152 GB/s before the upgrade and 148–151 GB/s afterward.</p>
