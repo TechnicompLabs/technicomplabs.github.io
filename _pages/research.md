@@ -36,7 +36,7 @@ For the [Benchtop installation tests]({{ '/blog/2026/12/benchtop-installation/' 
 
 Linux containers let several services on Galactus use different software libraries while sharing the same processor and memory. Comparing memory bandwidth on the host and inside a container established a baseline for the inference experiments.
 
-[Virtualization and homelab infrastructure]({{ '/research/infrastructure/' | relative_url }})
+[Research Computing Infrastructure]({{ '/research/infrastructure/' | relative_url }}) · [Infrastructure notebook]({{ site.data.notebooks.infrastructure.url }})
 
 <h2 id="historical-systems">Historical computing</h2>
 

@@ -8,8 +8,8 @@
   url: /benchtop/
   art: workstation
   summary: Benchtop is an immutable Linux distribution for research workstations. Developers can install new tools without changing the kernel or desktop.
-- title: Virtualization and storage
-  field: Homelab infrastructure
+- title: Research infrastructure
+  field: Systems engineering
   url: /research/infrastructure/
   art: server
-  summary: A separate ZFS dataset holds 3.7 TiB of model files on Galactus. The inference service still uses the same paths inside its Linux container.
+  summary: Tests on Galactus examined how thread placement and Linux containers affected memory bandwidth. On a Mac, QEMU emulated an x86-64 PC for installation tests.

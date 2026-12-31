@@ -1,20 +1,23 @@
 ---
-title: Virtualization and homelab infrastructure
+title: Research Computing Infrastructure
 permalink: /research/infrastructure/
 section: Research
 kicker: Systems engineering
-subtitle: Galactus hosts both day-to-day services and experiments. Separate software environments allow changes to one service while the others continue to use their existing libraries and tools.
+subtitle: The lab uses containers to isolate services, virtual machines to repeat installations and emulators to study software written for other computers.
 contents:
   - label: Service placement
     anchor: service-placement
-  - label: Model storage
+  - label: Storage
     anchor: model-storage
   - label: Installation tests
     anchor: installation-tests
+  - label: Historical systems
+    anchor: historical-systems
   - label: Notebook
     anchor: notebook
 ---
 {% assign repo = site.data.notebooks.inference.url %}
+{% assign book = site.data.notebooks.infrastructure %}
 ## Service placement
 
 On [Galactus]({{ '/lab/#galactus' | relative_url }}), Proxmox hosts separate Linux containers for inference, document conversion and code execution. Updating the libraries that Docling uses to convert a PDF leaves the environment in which Maya loads a model unchanged.
@@ -30,27 +33,26 @@ On [Galactus]({{ '/lab/#galactus' | relative_url }}), Proxmox hosts separate Lin
   <figcaption>Each service has its own software environment. All three share the memory channels on Galactus.</figcaption>
 </figure>
 
-In an unrestricted container, the STREAM benchmark measured memory bandwidth within 1% of the result on the host. Both tests ran a single workload. Measuring the cost of contention would require running several workloads at once.
+In July, the [16-thread STREAM results]({{ book.url }}/blob/main/Test%20Results/Memory%20Bandwidth.md) in an unrestricted container differed from the host results by 0.92–1.84% across four kernels. In a separate run inside the container, changing thread placement reduced the Copy rate by 41.2%. Both comparisons used a single workload. The effect of running several services under load remains an open question.
 
-[Machine configuration and STREAM results]({{ repo }}/blob/main/Model%20Hosting/Machines/galactus/README.md) · [Service configuration]({{ repo }}/blob/main/Lab%20Log/2026-11-11-openwebui-services-and-access.md)
+[Galactus configuration]({{ book.url }}/blob/main/Infrastructure/Galactus.md) · [Service configuration]({{ repo }}/blob/main/Lab%20Log/2026-11-11-openwebui-services-and-access.md)
 
-## Model storage
+<h2 id="model-storage">Storage</h2>
 
-By December, model files occupied 3.7 TiB of the inference container’s root filesystem. Moving the files to a separate ZFS dataset on the same pool made it possible to manage them independently. Mounting the dataset at `/models` inside the container preserved the paths in the inference configurations.
+On Galactus, a separate ZFS dataset lets the lab manage persistent storage independently of a container’s root filesystem. After the move, the original directory still existed beneath the mount. [Checking the mounted filesystem]({{ '/blog/2026/12/model-storage/' | relative_url }}) established which copy the application was using.
 
-[Verifying the model storage migration]({{ '/blog/2026/12/model-storage/' | relative_url }})
+On the separate storage server, a [drive survey]({{ book.url }}/blob/main/Test%20Results/Drive%20Health.md) found a disk that repeatedly failed its self-tests while ZFS reported the array online. The notebook compares three readings from the same drive.
 
 ## Installation tests
 
-A virtual machine with a TPM and UEFI Secure Boot provided the same disk and firmware for two successive installations of Benchtop Linux. After the first installation, enabling discard through the encrypted volume required a manual change. The second test confirmed that the revised Agama profile enabled it automatically.
+For [two installations of Benchtop Linux]({{ book.url }}/blob/main/Test%20Results/Installation.md), QEMU emulated the same x86-64 PC on a Mac with Apple silicon. Both tests used a virtual TPM and UEFI Secure Boot. After the first installation, enabling discard through the encrypted volume required a manual change. The second test confirmed that the revised Agama profile enabled it automatically.
 
 [Testing the Agama installation]({{ '/blog/2026/12/benchtop-installation/' | relative_url }}) · [Test scripts and output]({{ site.data.notebooks.benchtop.url }}/blob/main/Test%20Results/Agama%20VM/README.md)
 
+## Historical systems
+
+[Borg]({{ book.url }}/blob/main/Infrastructure/Borg.md) is a proposed virtualization platform for running older operating systems with physical graphics and sound cards. [RetroQEMU]({{ book.url }}/blob/main/Infrastructure/RetroQEMU.md) examines how independently developed implementations of historical machines could share a QEMU source tree. The first comparison covered eight development branches.
+
 ## Notebook
 
-{% assign book = site.data.notebooks.infrastructure %}
-{% if book.url %}
-[{{ book.title }} notebook]({{ book.url }})
-{% else %}
-A [virtualization and homelab infrastructure notebook]({{ '/notebooks/#infrastructure' | relative_url }}) is in preparation. The [inference]({{ repo }}) and [Benchtop]({{ site.data.notebooks.benchtop.url }}) notebooks contain the records of the experiments described here.
-{% endif %}
+[Research Computing Infrastructure Notebook]({{ book.url }}) · [Lab log]({{ book.url }}{{ book.links['Lab log'] }}) · [Test results]({{ book.url }}{{ book.links['Test results'] }}) · [Investigations]({{ book.url }}{{ book.links['Investigations'] }})

@@ -29,7 +29,7 @@ Use the first person singular in the lab notes, research notebooks, personal int
 - `_data/navigation.yml` controls the main navigation. Keep existing permalinks when changing labels. The Software index uses `/projects/` and the lab notes use `/blog/`.
 - `_pages/research.md` introduces the work by subject. Keep individual experiments with their source notebooks. Use a lab note to explain an experiment in detail.
 - `_data/work.yml` lists the projects on the homepage. Each `art` value names an illustration in `_includes/` without its extension.
-- `_data/notebooks.yml` supplies the notebook directory and the repository URLs used throughout the site. When the virtualization notebook is public, set `infrastructure.url`, revise the summary and add its section links as paths relative to the repository. The directory and infrastructure page will both use the new URL.
+- `_data/notebooks.yml` supplies the notebook directory and the repository URLs used throughout the site. Each notebook entry supplies its GitHub URL, summary and section links relative to that repository. The research pages use the same repository URLs.
 - `_data/qwen.yml` contains the prompt lengths and timings from the [December 8 measurement](https://github.com/pauldmartinphd/llm-performance-engineering-notebook/blob/main/Lab%20Log/2026-12-08-macbook-qwen4-35b-benchmark.md). The same chart appears on the homepage and in the note.
 
 ## Software releases
