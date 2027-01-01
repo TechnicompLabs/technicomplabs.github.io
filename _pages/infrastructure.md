@@ -2,7 +2,7 @@
 title: Research Computing Infrastructure
 permalink: /research/infrastructure/
 section: Research
-kicker: Systems engineering
+kicker: Computer Systems and Architecture
 subtitle: The lab uses containers to isolate services, virtual machines to repeat installations and emulators to study software written for other computers.
 contents:
   - label: Service placement

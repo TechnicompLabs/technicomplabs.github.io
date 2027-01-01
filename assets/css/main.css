@@ -142,6 +142,19 @@ figcaption { color: var(--muted); font-size: .88rem; line-height: 1.5; margin-to
 .track i { background: var(--plot); }
 .track i + i, .legend span + span::before { background: var(--second); }
 
+/* Research programs */
+.programs { column-gap: clamp(1.7rem, 3.5vw, 3.4rem); }
+.programs section { display: flex; flex-direction: column; }
+.programs img { width: 100%; aspect-ratio: 2.25; object-fit: cover; }
+.programs #computer-systems img { object-position: 50% 72%; }
+.programs #artificial-intelligence img { object-position: 50% 28%; }
+.programs #security img { object-position: 50% 18%; }
+.programs h2 { font-size: clamp(1.65rem, 2.6vw, 2.35rem); margin: 1.25rem 0 .9rem; }
+.programs p { text-wrap: pretty; }
+.programs ul { margin: auto 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .4rem 1.45rem; font-weight: 580; font-size: .96rem; }
+.methods { display: grid; gap: 1.4rem 4vw; grid-template-columns: 2fr 3fr; }
+.methods h2 { font-size: clamp(1.85rem, 3vw, 2.45rem); }
+
 /* Interior pages and research notes */
 .interior { padding-block: clamp(2.5rem, 4.4vw, 4.25rem) clamp(3rem, 6vw, 6rem); }
 .page-header { padding-bottom: clamp(1.55rem, 2.8vw, 2.75rem); margin-bottom: clamp(1.8rem, 3vw, 3rem); border-bottom: 1px solid var(--line); }
@@ -238,7 +251,7 @@ dt { font-weight: 650; }
   .site-nav { gap: .12rem clamp(.45rem, calc(7vw - 1rem), 1.1rem); }
   .site-nav a { font-size: clamp(.8rem, 3.78vw, .91rem); }
   .brand img { width: 2.5rem; }
-  .duo, .photo-entry, .collection-lead, .package-list { grid-template-columns: minmax(0,1fr); }
+  .duo, .photo-entry, .collection-lead, .package-list, .methods { grid-template-columns: minmax(0,1fr); }
   .section-line { gap: .7rem; flex-wrap: wrap; }
   .section-line a { font-size: .9rem; gap: .3rem; }
   .gallery { gap: 1.3rem; }

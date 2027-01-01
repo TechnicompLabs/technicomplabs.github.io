@@ -12,6 +12,8 @@ contents:
     anchor: applications-and-updates
   - label: Installation
     anchor: trying-the-alpha
+  - label: Linux Release Engineering
+    anchor: linux-release-engineering
   - label: Source and builds
     anchor: project-resources
 ---
@@ -23,7 +25,7 @@ contents:
 
 ## The workstation
 
-Benchtop grew out of [research on the delivery of security updates]({{ '/research/#technicomp-benchtop-linux-tcbl' | relative_url }}). A driver update in the middle of an experiment can affect the comparison between runs. Benchtop aims to give developers control over when to update the kernel or desktop while keeping their development tools current.
+Benchtop grew out of [research on the delivery of security updates](#linux-release-engineering). A driver update in the middle of an experiment can affect the comparison between runs. Benchtop aims to give developers control over when to update the kernel or desktop while keeping their development tools current.
 
 The initial package selection came from openSUSE Aeon. The lab builds the installation medium and packages from the tested openSUSE Tumbleweed snapshot. The alpha ships with Tumbleweed’s kernel and GNOME.
 
@@ -52,6 +54,12 @@ The ISO boots the Agama network installer. Agama downloads the selected packages
 The lab tests GNOME on Wayland with hardware acceleration and a display resolution of at least 1920 × 1080. The distribution may also run on systems below these specifications.
 
 The [December installation tests]({{ '/blog/2026/12/benchtop-installation/' | relative_url }}) covered two successive builds in a UEFI virtual machine with Secure Boot and a TPM. The lab retired the earlier self-installing image and its tik installer on December 5.
+
+## Linux Release Engineering
+
+To measure how long it takes a [security fix to reach users]({{ '/research/#security' | relative_url }}), the lab first has to determine which releases of a package contained the error. A distribution may apply a fix to an older release without changing the upstream version number. An earlier release may also predate the introduction of the error.
+
+Examining the source code distributed with each package makes it possible to identify the affected releases. For each affected distribution, the lab measures the interval between publication of the original fix and the first release of a corrected package.
 
 ## Project resources
 
