@@ -144,14 +144,17 @@ figcaption { color: var(--muted); font-size: .88rem; line-height: 1.5; margin-to
 
 /* Research programs */
 .programs { column-gap: clamp(1.7rem, 3.5vw, 3.4rem); }
-.programs section { display: flex; flex-direction: column; }
+.program-link { display: block; text-decoration: none; }
 .programs img { width: 100%; aspect-ratio: 2.25; object-fit: cover; }
 .programs #computer-systems img { object-position: 50% 72%; }
 .programs #artificial-intelligence img { object-position: 50% 28%; }
 .programs #security img { object-position: 50% 18%; }
-.programs h2 { font-size: clamp(1.65rem, 2.6vw, 2.35rem); margin: 1.25rem 0 .9rem; }
+.programs h2 { display: flex; justify-content: space-between; align-items: baseline; gap: .65rem; font-size: clamp(1.65rem, 2.55vw, 2.35rem); margin: 1.25rem 0 .9rem; }
+.programs h2 span { color: var(--accent); font: 1.4rem/1 var(--sans); }
+.program-link:hover h2, .program-link:focus-visible h2 { text-decoration: underline; text-decoration-thickness: 1px; }
 .programs p { text-wrap: pretty; }
-.programs ul { margin: auto 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .4rem 1.45rem; font-weight: 580; font-size: .96rem; }
+.program-detail .contents { gap: 1.6rem; }
+.program-detail .contents div { display: grid; gap: .6rem; }
 .methods { display: grid; gap: 1.4rem 4vw; grid-template-columns: 2fr 3fr; }
 .methods h2 { font-size: clamp(1.85rem, 3vw, 2.45rem); }
 
@@ -225,6 +228,7 @@ dt { font-weight: 650; }
 @media (max-width: 52rem) {
   .with-contents { display: block; }
   .contents { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; position: static; margin-bottom: 2rem; }
+  .program-detail .contents { border: 0; border-top: 1px solid var(--line); margin: 2rem 0 0; padding: 1.4rem 0 0; gap: 1.5rem 3rem; }
   .cover-intro { padding-block: 2.4rem; }
   .cover h1 { font-size: 5.35vw; }
   .cover .eyebrow::before { display: none; }

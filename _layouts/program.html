@@ -1,0 +1,22 @@
+---
+layout: page
+---
+<div class="with-contents program-detail">
+  <div class="prose">{{ content }}</div>
+  <aside class="contents" aria-label="Related work">
+    <div>
+      <strong>At Technicomp Labs</strong>
+      {% for url in page.projects %}
+        {% assign project = site.pages | where: "url", url | first %}
+        <a href="{{ url | relative_url }}">{{ project.title }}</a>
+      {% endfor %}
+    </div>
+    <div>
+      <strong>Notebook entries on GitHub</strong>
+      {% for entry in page.records %}
+        {% assign book = site.data.notebooks[entry.book] %}
+        <a href="{{ book.url }}/blob/main/{{ entry.path }}">{{ entry.title }}&nbsp;<span aria-hidden="true">↗</span></a>
+      {% endfor %}
+    </div>
+  </aside>
+</div>

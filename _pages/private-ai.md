@@ -2,7 +2,7 @@
 title: Private AI
 permalink: /research/private-ai/
 section: Research
-kicker: Artificial Intelligence
+program: /research/artificial-intelligence/
 subtitle: Galactus runs a private AI assistant for research and open source development. Local inference gives the researcher control over which documents and source code to share with third parties.
 contents:
   - label: Model placement

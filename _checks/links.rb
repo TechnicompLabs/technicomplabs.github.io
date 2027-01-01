@@ -46,3 +46,21 @@ pages.each do |file, doc|
 end
 abort missing.join("\n") unless missing.empty?
 puts "Checked #{pages.size} pages and #{targets.uniq.size} distinct notebook paths."
+
+# A program card should open the named program, even if another destination
+# would also be a valid link. External records belong on the program page.
+research = pages.fetch(root / "research/index.html")
+cards = research.css(".programs > section")
+abort "No research programs found." if cards.empty?
+cards.each do |card|
+  links = card.css("a[href]")
+  abort "Expected one destination for #{card['id']}." unless links.size == 1
+  link = links.first
+  url = link["href"]
+  abort "Expected a full program page for #{url}." unless url.match?(%r{\A/research/[a-z0-9-]+/\z})
+  page = pages.fetch(root / url.delete_prefix("/") / "index.html")
+  heading = link.at_css("h2")&.at_xpath("text()")&.text&.strip
+  abort "Research title mismatch at #{url}." unless heading && heading == page.at_css("h1")&.text
+  abort "No return link at #{url}." unless page.at_css('.page-header a[href="/research/"]')
+end
+puts "Checked #{cards.size} program titles, destinations and return links."

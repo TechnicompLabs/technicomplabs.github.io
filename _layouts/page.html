@@ -3,7 +3,13 @@ layout: default
 ---
 <article class="wrap interior">
   <header class="page-header">
-    {% if page.kicker %}<p class="eyebrow">{{ page.kicker }}</p>{% endif %}
+    {% if page.layout == 'program' or page.program %}
+      {% assign parent_url = page.program | default: '/research/' %}
+      {% assign parent = site.pages | where: "url", parent_url | first %}
+      <p class="eyebrow"><a href="{{ parent.url | relative_url }}"><span aria-hidden="true">←</span> {{ parent.title }}</a></p>
+    {% elsif page.kicker %}
+      <p class="eyebrow">{{ page.kicker }}</p>
+    {% endif %}
     <h1>{{ page.title }}</h1>
     {% if page.subtitle %}<p class="lede">{{ page.subtitle }}</p>{% endif %}
   </header>
@@ -14,6 +20,6 @@ layout: default
       {% for item in page.contents %}<a href="#{{ item.anchor }}">{{ item.label }}</a>{% endfor %}
     </nav>
   {% endif %}
-    <div class="{% if page.wide %}wide-body{% else %}prose{% endif %}">{{ content }}</div>
+    <div class="{% if page.wide or page.layout == 'program' %}wide-body{% else %}prose{% endif %}">{{ content }}</div>
   {% if page.contents %}</div>{% endif %}
 </article>

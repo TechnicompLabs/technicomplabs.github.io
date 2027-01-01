@@ -25,7 +25,7 @@ contents:
 
 ## The workstation
 
-Benchtop grew out of [research on the delivery of security updates](#linux-release-engineering). A driver update in the middle of an experiment can affect the comparison between runs. Benchtop aims to give developers control over when to update the kernel or desktop while keeping their development tools current.
+Benchtop grew out of research on the delivery of security updates. A driver update in the middle of an experiment can affect the comparison between runs. Benchtop aims to give developers control over when to update the kernel or desktop while keeping their development tools current.
 
 The initial package selection came from openSUSE Aeon. The lab builds the installation medium and packages from the tested openSUSE Tumbleweed snapshot. The alpha ships with Tumbleweed’s kernel and GNOME.
 
@@ -43,7 +43,7 @@ GNOME Software installs desktop applications from Flathub. The first time a user
 
 [Download an x86-64 installer from the openSUSE Build Service](https://download.opensuse.org/repositories/home:/technicomp:/benchtop:/installer/images/iso/)
 
-The ISO boots the Agama network installer. Agama downloads the selected packages from the Tumbleweed and Benchtop repositories during installation. Consequently, two installations from the same ISO can contain different package versions. The installer offers optional disk encryption and TPM enrollment.
+The ISO boots the Agama network installer. Agama downloads the selected packages from the Tumbleweed and Benchtop repositories during installation. The installer offers optional disk encryption and TPM enrollment.
 
 | Component | Minimum | Recommended |
 | --- | --- | --- |
@@ -57,9 +57,9 @@ The [December installation tests]({{ '/blog/2026/12/benchtop-installation/' | re
 
 ## Linux Release Engineering
 
-To measure how long it takes a [security fix to reach users]({{ '/research/#security' | relative_url }}), the lab first has to determine which releases of a package contained the error. A distribution may apply a fix to an older release without changing the upstream version number. An earlier release may also predate the introduction of the error.
+Since Agama retrieves packages during installation, two installations made with the same ISO can contain different revisions of a package. Establishing whether a security fix reached a particular workstation requires checking the installed package and the source used to build it.
 
-Examining the source code distributed with each package makes it possible to identify the affected releases. For each affected distribution, the lab measures the interval between publication of the original fix and the first release of a corrected package.
+[Computer Security and Privacy]({{ '/research/security/' | relative_url }})
 
 ## Project resources
 
