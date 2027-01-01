@@ -3,7 +3,7 @@ layout: program
 section: Research
 title: Computer Security and Privacy
 permalink: /research/security/
-subtitle: The lab studies how devices handle private information, how security fixes reach users and whether the protections specified in a system configuration take effect.
+subtitle: The lab studies how devices handle private information, how systems use cryptography to control access to that information and how security fixes reach users.
 image: /assets/images/lab-overview.jpg
 projects:
   - /benchtop/
@@ -24,6 +24,14 @@ records:
 In his research on medical devices, Dr. Martin studied the implications of device security for patient privacy. The same concern applies to any device that collects information about the person using it.
 
 Examining a device’s hardware and firmware helps establish which information it can collect and retain. Observing its communications helps determine what it actually transmits, to whom and under what circumstances.
+
+## Applied Cryptography
+
+A physician making rounds may use several workstations to review patient records. Authenticating the physician at each workstation establishes who is requesting access. The hospital must also determine which patients’ records the physician is authorized to view.
+
+Dr. Martin and his collaborators designed [Kerberos Bracelet Identification (KBID)](https://pauldmartin.phd/publication/2016-kbid) to let a clinician authenticate at successive workstations without reentering a password. At login, the first workstation transmitted a Kerberos credential to the bracelet through the wearer’s skin. The bracelet was designed to lose its cryptographic secret when removed.
+
+The [Beacon+](https://pauldmartin.phd/portfolio/beacon-plus/) project examined how a hospital could use a clinician’s location as an additional factor in deciding which records to display. The system used Bluetooth Low Energy beacons to establish the clinician’s proximity to a patient.
 
 ## Linux Release Engineering
 

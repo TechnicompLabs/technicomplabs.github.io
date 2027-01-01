@@ -26,7 +26,7 @@ programs:
     alt: Test instruments and rework equipment in the electronics workshop
     width: 1600
     height: 1200
-    summary: Research includes reverse engineering hardware and firmware, examining how devices handle private information and measuring how long it takes security fixes to reach users.
+    summary: The lab studies device privacy, applied cryptography and the delivery of security updates. This work includes reverse engineering hardware and firmware to determine how devices handle sensitive information.
   - id: computing-history
     url: /research/computing-history/
     anchor: historical-systems
